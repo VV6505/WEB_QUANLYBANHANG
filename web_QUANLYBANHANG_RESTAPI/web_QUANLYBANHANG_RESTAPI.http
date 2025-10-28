@@ -1,0 +1,6 @@
+@web_QUANLYBANHANG_RESTAPI_HostAddress = http://localhost:5234
+
+GET {{web_QUANLYBANHANG_RESTAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

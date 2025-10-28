@@ -1,0 +1,145 @@
+﻿@model web_QUANLYBANHANG_MVC01.Models.SANPHAM
+
+@{
+    ViewBag.Title = "Chỉnh sửa sản phẩm";
+    Layout = "~/Views/Shared/_Layout.cshtml"; // Nếu bạn có layout
+}
+
+<h2 class="page-title">Chỉnh sửa sản phẩm</h2>
+
+<div class="edit-container">
+    <form action="~/SANPHAM/DoEdit" method="post" enctype="multipart/form-data" class="edit-form">
+        <input type="hidden" name="MASANPHAM" value="@Model.MASANPHAM" />
+
+        <label>Tên sản phẩm:</label>
+        <input type="text" name="TENSANPHAM" value="@Model.TENSANPHAM" required />
+
+        <label>Đơn giá:</label>
+        <input type="number" name="DONGIA" value="@Model.DONGIA" step="0.01" required />
+
+        <label>Số lượng:</label>
+        <input type="number" name="SOLUONG" value="@Model.SOLUONG" min="0" required />
+
+        <label>Mô tả:</label>
+        <textarea name="MOTA">@Model.MOTA</textarea>
+
+        <label>Ảnh hiện tại:</label>
+        <div class="image-preview">
+            <img src="@Url.Content("~/HINH/" + Model.HINHANH)" alt="Ảnh sản phẩm" width="120" />
+        </div>
+
+        <label>Chọn ảnh mới:</label>
+        <input type="file" name="HINHANH" class="file-input" />
+
+        <button type="submit" class="btn-save">💾 Lưu thay đổi</button>
+        <a href="~/SANPHAM/Index" class="btn-cancel">⬅ Quay lại</a>
+    </form>
+</div>
+
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: #f5f6fa;
+        color: #333;
+    }
+
+    .page-title {
+        text-align: center;
+        color: #2c3e50;
+        font-size: 26px;
+        margin-top: 20px;
+        margin-bottom: 25px;
+    }
+
+    .edit-container {
+        display: flex;
+        justify-content: center;
+    }
+
+    .edit-form {
+        background: #fff;
+        padding: 30px 40px;
+        width: 500px;
+        border-radius: 15px;
+        box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    label {
+        font-weight: 600;
+        color: #34495e;
+        margin-top: 10px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    textarea,
+    .file-input {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 14px;
+        width: 100%;
+        transition: all 0.3s ease;
+    }
+
+        input[type="text"]:focus,
+        input[type="number"]:focus,
+        textarea:focus {
+            border-color: #2980b9;
+            outline: none;
+            box-shadow: 0 0 5px rgba(41, 128, 185, 0.3);
+        }
+
+    textarea {
+        resize: vertical;
+        min-height: 80px;
+    }
+
+    .image-preview {
+        text-align: center;
+        margin: 10px 0;
+    }
+
+        .image-preview img {
+            border-radius: 8px;
+            border: 2px solid #ddd;
+            background-color: #fafafa;
+        }
+
+    .btn-save {
+        background-color: #27ae60;
+        color: white;
+        border: none;
+        padding: 10px;
+        border-radius: 8px;
+        font-size: 15px;
+        cursor: pointer;
+        transition: background 0.3s;
+        margin-top: 10px;
+    }
+
+        .btn-save:hover {
+            background-color: #219150;
+        }
+
+    .btn-cancel {
+        display: inline-block;
+        text-align: center;
+        margin-top: 8px;
+        background-color: #bdc3c7;
+        color: #2c3e50;
+        text-decoration: none;
+        padding: 8px;
+        border-radius: 8px;
+        font-weight: 500;
+        transition: all 0.3s;
+    }
+
+        .btn-cancel:hover {
+            background-color: #95a5a6;
+            color: #fff;
+        }
+</style>

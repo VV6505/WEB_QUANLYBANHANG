@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="dbQUANLYBANHANG" Class="DCDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Table Name="dbo.tbDANHMUC" Member="tbDANHMUCs">
+    <Type Name="tbDANHMUC">
+      <Column Name="MADANHMUC" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="TENDANHMUC" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="DANHMUCCHA" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MOTA" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Association Name="tbDANHMUC_tbSANPHAM" Member="tbSANPHAMs" ThisKey="MADANHMUC" OtherKey="MADANHMUC" Type="tbSANPHAM" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tbSANPHAM" Member="tbSANPHAMs">
+    <Type Name="tbSANPHAM">
+      <Column Name="MASANPHAM" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="TENSANPHAM" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="DONGIA" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="SOLUONG" Type="System.Decimal" DbType="Decimal(18,0)" CanBeNull="true" />
+      <Column Name="HINHANH" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="MOTA" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="MADANHMUC" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="tbDANHMUC_tbSANPHAM" Member="tbDANHMUC" ThisKey="MADANHMUC" OtherKey="MADANHMUC" Type="tbDANHMUC" IsForeignKey="true" />
+    </Type>
+  </Table>
+</Database>

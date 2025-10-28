@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="DC">
+  <DataContextMoniker Name="/DCDataContext" />
+  <nestedChildShapes>
+    <classShape Id="e37e7c07-6ff9-40d9-90a4-70155ba6881e" absoluteBounds="0.5, 1.125, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/DCDataContext/tbDANHMUC" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5aae79ec-2d38-4296-b4f1-43feb47da664" absoluteBounds="0.51500000000000012, 1.585, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="dfcc6ce3-94d2-4ad8-b364-5f5564530d7e" absoluteBounds="3.5, 1.125, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/DCDataContext/tbSANPHAM" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fbc85354-c073-4245-a2fb-634f71322a21" absoluteBounds="3.5149999999999997, 1.585, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.5 : 1.91429768880208); (3.5 : 1.91429768880208)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DCDataContext/tbDANHMUC/tbDANHMUC_tbSANPHAM" />
+      <nodes>
+        <classShapeMoniker Id="e37e7c07-6ff9-40d9-90a4-70155ba6881e" />
+        <classShapeMoniker Id="dfcc6ce3-94d2-4ad8-b364-5f5564530d7e" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

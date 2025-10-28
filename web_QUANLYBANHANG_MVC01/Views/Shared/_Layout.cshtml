@@ -1,0 +1,139 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - My ASP.NET Application</title>
+
+    @* CSS *@
+    <link href="@Url.Content("~/Content/css/style.css")" rel="stylesheet" type="text/css" />
+    <link href="@Url.Content("~/Content/css/iecss.css")" rel="stylesheet" type="text/css" />
+
+    @Scripts.Render("~/bundles/modernizr")
+</head>
+<body>
+    <div id="main_container">
+        <div class="top_bar">
+            <div class="top_search">
+                <div class="search_text"><a href="#">Advanced Search</a></div>
+                <input type="text" class="search_input" name="search" />
+                <input type="image" src="@Url.Content("~/HINH/search.gif")" class="search_bt" />
+            </div>
+            <div class="languages">
+                <div class="lang_text">Languages:</div>
+                <a href="#" class="lang"><img src="@Url.Content("~/HINH/en.gif")" alt="" /></a>
+                <a href="#" class="lang"><img src="@Url.Content("~/HINH/de.gif")" alt="" /></a>
+            </div>
+        </div>
+
+        <div id="header">
+            <div id="logo">
+                <a href="#"><img src="@Url.Content("~/HINH/logo.png")" alt="" width="237" height="140" /></a>
+            </div>
+
+            <div class="oferte_content">
+                <div class="top_divider"><img src="@Url.Content("~/HINH/header_divider.png")" alt="" width="1" height="164" /></div>
+                <div class="oferta">
+                    <div class="oferta_content">
+                        <img src="@Url.Content("~/HINH/laptop.png")" width="94" height="92" alt="" class="oferta_img" />
+                        <div class="oferta_details">
+                            <div class="oferta_title">Samsung GX 2004 LM</div>
+                            <div class="oferta_text">Lorem ipsum dolor sit amet...</div>
+                            <a href="#" class="details">details</a>
+                        </div>
+                    </div>
+                    <div class="oferta_pagination">
+                        <span class="current">1</span> <a href="#">2</a> <a href="#">3</a> <a href="#">4</a>
+                    </div>
+                </div>
+                <div class="top_divider"><img src="@Url.Content("~/HINH/header_divider.png")" alt="" width="1" height="164" /></div>
+            </div>
+        </div>
+
+        <div id="main_content">
+            <div id="menu_tab">
+                <div class="left_menu_corner"></div>
+                <ul class="menu">
+                    <li><a href="@Url.Action("Index", "SANPHAM")" class="nav1">Home</a></li>
+                    <li class="divider"></li>
+                    <li><a href="@Url.Action("Index", "SANPHAM")" class="nav2">Products</a></li>
+                    <li class="divider"></li>
+                    <li><a href="#" class="nav3">Specials</a></li>
+                    <li class="divider"></li>
+                    <li><a href="@Url.Action("Index", "Login")" class="nav4">My account</a></li>
+                    <li class="divider"></li>
+                    <li><a href="@Url.Action("Index", "Cart")" class="nav3">🛒 Giỏ hàng</a></li>
+                    <li class="divider"></li>
+                    <li><a href="#" class="nav4">Sign Up</a></li>
+                    <li class="divider"></li>
+                    <li><a href="#" class="nav5">Shipping</a></li>
+                    <li class="divider"></li>
+                    <li><a href="#" class="nav6">Contact Us</a></li>
+                    <li class="divider"></li>
+                </ul>
+                <div class="right_menu_corner"></div>
+            </div>
+
+            <div class="crumb_navigation">Navigation: <span class="current">Home</span></div>
+
+            <div class="left_content">
+                <div class="title_box">Categories</div>
+                <ul class="left_menu">
+                    <li class="odd"><a href="#">Processors</a></li>
+                    <li class="even"><a href="#">Motherboards</a></li>
+                </ul>
+
+                <div class="title_box">Special Products</div>
+                <div class="border_box">
+                    <div class="product_title"><a href="#">Motorola 156 MX-VL</a></div>
+                    <div class="product_img"><a href="#"><img src="@Url.Content("~/HINH/laptop.png")" alt="" /></a></div>
+                    <div class="prod_price"><span class="reduce">350$</span> <span class="price">270$</span></div>
+                </div>
+
+                <div class="banner_adds"><a href="#"><img src="@Url.Content("~/HINH/bann2.jpg")" alt="" /></a></div>
+            </div>
+
+            <div class="center_content">
+                @RenderBody()
+            </div>
+
+            <div class="right_content">
+                <div class="shopping_cart">
+                    <div class="cart_title">Shopping cart</div>
+                    <div class="cart_details">
+                        3 items<br />
+                        Total: <span class="price">350$</span>
+                    </div>
+                    <div class="cart_icon">
+                        <a href="#"><img src="@Url.Content("~/HINH/shoppingcart.png")" alt="" width="48" height="48" /></a>
+                    </div>
+                </div>
+
+                <div class="title_box">What's new</div>
+                <div class="border_box">
+                    <div class="product_title"><a href="#">Motorola 156 MX-VL</a></div>
+                    <div class="product_img"><a href="#"><img src="@Url.Content("~/HINH/p2.gif")" alt="" /></a></div>
+                    <div class="prod_price"><span class="reduce">350$</span> <span class="price">270$</span></div>
+                </div>
+
+                <div class="banner_adds"><a href="#"><img src="@Url.Content("~/HINH/bann1.jpg")" alt="" /></a></div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="left_footer"><img src="@Url.Content("~/HINH/footer_logo.png")" alt="" width="170" height="49" /></div>
+            <div class="center_footer">
+                &copy; @DateTime.Now.Year - My ASP.NET Application<br />
+                <a href="#"><img src="@Url.Content("~/HINH/csscreme.jpg")" alt="csscreme" /></a><br />
+                <img src="@Url.Content("~/HINH/payment.gif")" alt="" />
+            </div>
+            <div class="right_footer">
+                <a href="#">home</a> <a href="#">about</a> <a href="#">contact us</a>
+            </div>
+        </div>
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @RenderSection("scripts", required: false)
+</body>
+</html>

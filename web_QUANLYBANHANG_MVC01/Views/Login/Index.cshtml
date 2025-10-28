@@ -1,0 +1,28 @@
+﻿@{
+    ViewBag.Title = "Đăng nhập hệ thống";
+}
+
+<div class="login-container" style="max-width:400px;margin:60px auto;padding:30px;border:1px solid #ccc;border-radius:12px;background:#fafafa;">
+    <h2 style="text-align:center;margin-bottom:20px;">Đăng nhập hệ thống</h2>
+
+    <form method="post" action="/Login/Index">
+        <div style="margin-bottom:15px;">
+            <label>Tên đăng nhập</label>
+            <input type="text" name="username" class="form-control" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;" />
+        </div>
+
+        <div style="margin-bottom:15px;">
+            <label>Mật khẩu</label>
+            <input type="password" name="password" class="form-control" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;" />
+        </div>
+
+        <button type="submit" style="width:100%;padding:10px;background:#007bff;color:#fff;border:none;border-radius:6px;cursor:pointer;">
+            Đăng nhập
+        </button>
+
+        @if (ViewBag.Error != null)
+        {
+            <p style="color:red;margin-top:10px;">@ViewBag.Error</p>
+        }
+    </form>
+</div>

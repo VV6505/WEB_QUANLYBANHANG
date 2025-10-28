@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "web_QUANLYBANHANG_MVC01\\web_QUANLYBANHANG_MVC01.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "web_QUANLYBANHANG_RESTAPI\\web_QUANLYBANHANG_RESTAPI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

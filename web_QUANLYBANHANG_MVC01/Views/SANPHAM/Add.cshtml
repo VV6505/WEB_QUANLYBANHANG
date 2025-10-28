@@ -1,0 +1,151 @@
+﻿@model web_QUANLYBANHANG_MVC01.Models.SANPHAM
+@{
+    ViewBag.Title = "Thêm sản phẩm";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="page-title">➕ Thêm sản phẩm mới</h2>
+
+<div class="form-container">
+    <form action="~/SANPHAM/DoAdd" method="post" enctype="multipart/form-data" class="add-form">
+
+        <div class="form-group">
+            <label for="TENSANPHAM">Tên sản phẩm</label>
+            <input type="text" id="TENSANPHAM" name="TENSANPHAM" placeholder="Nhập tên sản phẩm..." required />
+        </div>
+
+        <div class="form-group">
+            <label for="DONGIA">Đơn giá (VNĐ)</label>
+            <input type="number" id="DONGIA" name="DONGIA" step="100" min="0" placeholder="Nhập đơn giá..." required />
+        </div>
+
+        <div class="form-group">
+            <label for="SOLUONG">Số lượng</label>
+            <input type="number" id="SOLUONG" name="SOLUONG" min="1" placeholder="Nhập số lượng..." required />
+        </div>
+
+        <div class="form-group">
+            <label for="HINHANH">Ảnh sản phẩm</label>
+            <input type="file" id="HINHANH" name="HINHANH" accept="image/*" />
+        </div>
+
+        <div class="form-group">
+            <label for="MOTA">Mô tả</label>
+            <textarea id="MOTA" name="MOTA" rows="4" placeholder="Nhập mô tả chi tiết về sản phẩm..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">💾 Lưu sản phẩm</button>
+        <a href="~/SANPHAM/Index" class="btn-cancel">⬅ Quay lại</a>
+    </form>
+</div>
+
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f0f3f5;
+        color: #333;
+    }
+
+    .page-title {
+        text-align: center;
+        color: #2c3e50;
+        font-size: 28px;
+        font-weight: 700;
+        margin: 40px 0 25px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .form-container {
+        width: 480px;
+        margin: 0 auto;
+        background: #ffffff;
+        border-radius: 16px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+        padding: 35px 45px;
+    }
+
+    .form-group {
+        margin-bottom: 18px;
+    }
+
+    label {
+        font-weight: 600;
+        color: #2c3e50;
+        margin-bottom: 6px;
+        display: block;
+        font-size: 15px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="file"],
+    textarea {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        outline: none;
+        transition: 0.3s;
+        font-size: 15px;
+    }
+
+        input[type="text"]:focus,
+        input[type="number"]:focus,
+        textarea:focus {
+            border-color: #3498db;
+            box-shadow: 0 0 6px rgba(52, 152, 219, 0.3);
+        }
+
+    textarea {
+        resize: none;
+    }
+
+    .btn-submit, .btn-cancel {
+        display: inline-block;
+        text-align: center;
+        font-size: 16px;
+        font-weight: 600;
+        padding: 12px 0;
+        width: 48%;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        text-decoration: none;
+    }
+
+    .btn-submit {
+        background: linear-gradient(90deg, #27ae60, #2ecc71);
+        color: #fff;
+    }
+
+    .btn-cancel {
+        background: #e74c3c;
+        color: #fff;
+        margin-left: 4%;
+    }
+
+    .btn-submit:hover {
+        background: linear-gradient(90deg, #1e874b, #27ae60);
+    }
+
+    .btn-cancel:hover {
+        background: #c0392b;
+    }
+
+    input::file-selector-button {
+        background: #3498db;
+        border: none;
+        padding: 8px 14px;
+        border-radius: 6px;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: 600;
+    }
+
+        input::file-selector-button:hover {
+            background: #2c80b4;
+        }
+</style>
