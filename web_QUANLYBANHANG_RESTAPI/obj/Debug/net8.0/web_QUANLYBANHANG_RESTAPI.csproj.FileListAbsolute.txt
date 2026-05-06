@@ -1,3 +1,11 @@
+D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.csproj.AssemblyReference.cache
+D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.AssemblyInfoInputs.cache
+D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.AssemblyInfo.cs
+D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.csproj.CoreCompileInputs.cache
+D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.sourcelink.json
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\appsettings.Development.json
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\appsettings.json
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.staticwebassets.endpoints.json
@@ -152,23 +160,10 @@ D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\w
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
-D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.csproj.AssemblyReference.cache
-D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.GeneratedMSBuildEditorConfig.editorconfig
-D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.AssemblyInfoInputs.cache
-D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.AssemblyInfo.cs
-D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.csproj.CoreCompileInputs.cache
-D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.MvcApplicationPartsAssemblyInfo.cs
-D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.MvcApplicationPartsAssemblyInfo.cache
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\scopedcss\bundle\web_QUANLYBANHANG_RESTAPI.styles.css
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.build.json
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.development.json
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets\msbuild.web_QUANLYBANHANG_RESTAPI.Microsoft.AspNetCore.StaticWebAssets.props
-D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets\msbuild.web_QUANLYBANHANG_RESTAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
-D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.web_QUANLYBANHANG_RESTAPI.props
-D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.web_QUANLYBANHANG_RESTAPI.props
-D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.web_QUANLYBANHANG_RESTAPI.props
-D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.pack.json
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUAN.2F4E5C1E.Up2Date
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.dll
@@ -176,3 +171,542 @@ D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\refint\web
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.pdb
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.genruntimeconfig.cache
 D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\ref\web_QUANLYBANHANG_RESTAPI.dll
+D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\appsettings.Development.json
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\appsettings.json
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.staticwebassets.endpoints.json
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.exe
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.deps.json
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.runtimeconfig.json
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.pdb
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Azure.Core.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Azure.Identity.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Humanizer.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.ClientModel.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.CodeDom.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Formats.Asn1.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.IO.Pipelines.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Memory.Data.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Text.Json.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.csproj.AssemblyReference.cache
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.GeneratedMSBuildEditorConfig.editorconfig
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.AssemblyInfoInputs.cache
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.AssemblyInfo.cs
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.csproj.CoreCompileInputs.cache
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.MvcApplicationPartsAssemblyInfo.cs
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.MvcApplicationPartsAssemblyInfo.cache
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.sourcelink.json
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\scopedcss\bundle\web_QUANLYBANHANG_RESTAPI.styles.css
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.build.json
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.development.json
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUAN.2F4E5C1E.Up2Date
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\refint\web_QUANLYBANHANG_RESTAPI.dll
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.pdb
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.genruntimeconfig.cache
+E:\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\ref\web_QUANLYBANHANG_RESTAPI.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\appsettings.json
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.staticwebassets.endpoints.json
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.exe
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.deps.json
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.runtimeconfig.json
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.pdb
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Humanizer.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.csproj.AssemblyReference.cache
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.AssemblyInfoInputs.cache
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.AssemblyInfo.cs
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.csproj.CoreCompileInputs.cache
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.sourcelink.json
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\scopedcss\bundle\web_QUANLYBANHANG_RESTAPI.styles.css
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUAN.2F4E5C1E.Up2Date
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\refint\web_QUANLYBANHANG_RESTAPI.dll
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.pdb
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.genruntimeconfig.cache
+C:\Users\TechCare\Desktop\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\ref\web_QUANLYBANHANG_RESTAPI.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\appsettings.Development.json
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.staticwebassets.endpoints.json
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\appsettings.json
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.exe
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.deps.json
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.runtimeconfig.json
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.pdb
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Azure.Core.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Azure.Identity.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Humanizer.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.ClientModel.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.CodeDom.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Formats.Asn1.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.IO.Pipelines.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Memory.Data.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\System.Text.Json.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.csproj.AssemblyReference.cache
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.GeneratedMSBuildEditorConfig.editorconfig
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.AssemblyInfoInputs.cache
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.AssemblyInfo.cs
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.csproj.CoreCompileInputs.cache
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.MvcApplicationPartsAssemblyInfo.cs
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.MvcApplicationPartsAssemblyInfo.cache
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.sourcelink.json
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\scopedcss\bundle\web_QUANLYBANHANG_RESTAPI.styles.css
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.build.json
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.development.json
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUAN.2F4E5C1E.Up2Date
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\refint\web_QUANLYBANHANG_RESTAPI.dll
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.pdb
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\web_QUANLYBANHANG_RESTAPI.genruntimeconfig.cache
+E:\PhungVanVu\HOCTAP\Year 3\HK125\WebNC\TH_WebNC\web_QUANLYBANHANG_MVC01\web_QUANLYBANHANG_RESTAPI\obj\Debug\net8.0\ref\web_QUANLYBANHANG_RESTAPI.dll

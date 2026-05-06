@@ -1,0 +1,309 @@
+﻿@model IEnumerable<web_QUANLYBANHANG_MVC01.Models.CHITIETHOADON>
+
+@{
+    ViewBag.Title = "Chi tiết hóa đơn";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@functions {
+    public string DichTrangThai(string trangThai)
+    {
+        switch (trangThai?.ToUpper())
+        {
+            case "DA_DAT_HANG":
+                return "Đã đặt hàng"; // 🛒 Khách vừa đặt hàng, chưa thanh toán
+            case "DA_THANH_TOAN":
+                return "Đã thanh toán"; // 💳 Đã thanh toán, chờ admin duyệt
+            case "CHUA_DUYET":
+                return "Chưa duyệt"; // ⏳ Đơn chờ duyệt
+            case "DA_DUYET":
+                return "Đã duyệt"; // 👨‍💼 Admin duyệt đơn
+            case "HOAN_THANH":
+                return "Hoàn tất"; // ✅ Đơn hàng hoàn tất
+            default:
+                return "Không xác định";
+        }
+    }
+}
+
+<div class="order-detail-container">
+    <h2 class="page-title">📦 Chi tiết hóa đơn #@ViewBag.MAHOADON</h2>
+
+    <div class="order-info">
+        <p><strong>📅 Ngày lập:</strong> @(ViewBag.NGAY != null ? ((DateTime)ViewBag.NGAY).ToString("dd/MM/yyyy HH:mm") : "—")</p>
+        <p><strong>🧾 Trạng thái:</strong> @DichTrangThai((string)ViewBag.TRANGTHAI)</p>
+        <p><strong>👤 Người duyệt:</strong> @(string.IsNullOrEmpty((string)ViewBag.NGUOIDUYET) ? "Chưa duyệt" : (string)ViewBag.NGUOIDUYET)</p>
+    </div>
+
+    <hr />
+
+    <h4>Danh sách sản phẩm</h4>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Hình ảnh</th>
+                <th>Sản phẩm</th>
+                <th>Số lượng</th>
+                <th>Đơn giá</th>
+                <th>Thành tiền</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model != null && Model.Any())
+            {
+                foreach (var ct in Model)
+                {
+                    var imgPath = string.IsNullOrEmpty(ct.HINHANH)
+                        ? Url.Content("~/images/no-image.png")
+                        : Url.Content("~/HINH/" + ct.HINHANH);
+
+                    <tr>
+                        <td><img src="@imgPath" alt="@ct.TENSANPHAM" class="product-img" /></td>
+                        <td>@(string.IsNullOrEmpty(ct.TENSANPHAM) ? "(Không rõ)" : ct.TENSANPHAM)</td>
+                        <td>@ct.SOLUONG</td>
+                        <td>@ct.DONGIA.ToString("N0") VND</td>
+                        <td>@ct.THANHTIEN.ToString("N0") VND</td>
+                    </tr>
+                }
+            }
+            else
+            {
+                <tr><td colspan="5" class="text-center">Không có chi tiết nào</td></tr>
+            }
+        </tbody>
+    </table>
+
+    <div class="summary">
+        <p><strong>Tổng cộng:</strong> @(Model?.Sum(x => x.THANHTIEN).ToString("N0") ?? "0") VND</p>
+    </div>
+
+    <div class="btn-group">
+        <a href="@Url.Action("Index", "Order")" class="btn btn-secondary">← Quay lại danh sách</a>
+
+        @{
+            string status = (string)ViewBag.TRANGTHAI ?? "";
+            if (status == "DA_DAT_HANG" || status == "CHUA_THANH_TOAN")
+            {
+                <form action="@Url.Action("Pay", "Order", new { id = ViewBag.MAHOADON })" method="post" style="display:inline;">
+                    <button type="submit" class="btn btn-primary">💳 Thanh toán</button>
+                </form>
+            }
+            else if (status == "DA_THANH_TOAN" || status == "CHUA_DUYET")
+            {
+                <span class="btn btn-warning disabled">⏳ Đang chờ admin duyệt</span>
+            }
+            else if (status == "DA_DUYET")
+            {
+                <span class="btn btn-success disabled">✅ Đã duyệt</span>
+            }
+            else if (status == "HOAN_THANH")
+            {
+                <span class="btn btn-success disabled">🎉 Hoàn tất</span>
+            }
+        }
+    </div>
+</div>
+
+<style>
+    .order-detail-container {
+        /* Nền và Khung */
+        background: #ffffff;
+        padding: 35px 40px;
+        border-radius: 16px; /* Bo góc hiện đại */
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1); /* Đổ bóng sâu, rõ ràng */
+        max-width: 900px; /* Chiều rộng phù hợp */
+        margin: 40px auto;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #333;
+    }
+
+    .page-title {
+        /* Tiêu đề */
+        font-size: 2.2rem;
+        font-weight: 800;
+        color: #3782f5;
+        margin-bottom: 30px;
+        text-align: center;
+        letter-spacing: 0.5px;
+    }
+
+    /* Khối thông tin chung (Ngày lập, Trạng thái) */
+    .order-info {
+        background: #f4f6f8; /* Nền xám nhạt */
+        padding: 18px 25px;
+        border-radius: 10px;
+        margin-bottom: 25px;
+        border-left: 5px solid #007bff; /* Đường viền nhấn mạnh */
+    }
+
+        .order-info p {
+            margin: 7px 0;
+            font-size: 1rem;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .order-info strong {
+            color: #1f3a63;
+            font-weight: 700;
+            min-width: 100px; /* Đảm bảo căn chỉnh */
+            display: inline-block;
+        }
+
+    hr {
+        border: 0;
+        height: 1px;
+        background-color: #e0e0e0;
+        margin: 25px 0;
+    }
+
+    h4 {
+        color: #1f3a63;
+        font-size: 1.4rem;
+        font-weight: 700;
+        margin-top: 20px;
+        margin-bottom: 15px;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 5px;
+    }
+
+    /* Bảng Chi tiết Sản phẩm */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+    }
+
+    th, td {
+        padding: 15px 10px; /* Tăng padding */
+        text-align: center;
+        border-bottom: 1px solid #f0f0f0;
+        vertical-align: middle;
+        font-size: 0.95rem;
+    }
+
+    th {
+        background-color: #2b4c7e;
+        color: #fff;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .table-striped tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .table-striped tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+    .product-img {
+        width: 70px;
+        height: 70px;
+        object-fit: cover;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+    }
+
+    /* Căn chỉnh dữ liệu trong bảng */
+    td:nth-child(2) { /* Cột Tên sản phẩm */
+        text-align: left;
+        font-weight: 600;
+        color: #007bff; /* Màu nhấn */
+    }
+
+    td:nth-child(4) { /* Đơn giá */
+        text-align: right;
+        font-weight: 500;
+    }
+
+    td:nth-child(5) { /* Thành tiền */
+        text-align: right;
+        font-weight: 700;
+        color: #e74c3c; /* Màu đỏ nổi bật */
+        font-size: 1rem;
+    }
+
+    /* Tổng cộng */
+    .summary {
+        text-align: right;
+        margin-top: 25px;
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #1f3a63;
+        border-top: 2px solid #ddd;
+        padding-top: 15px;
+    }
+
+    /* Nhóm nút */
+    .btn-group {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 25px;
+        align-items: center;
+    }
+
+    .btn-group form {
+        margin: 0;
+        padding: 0;
+    }
+
+    .btn {
+        border-radius: 8px;
+        padding: 10px 20px;
+        font-size: 1rem;
+        text-decoration: none;
+        border: none;
+        transition: all 0.25s ease;
+        font-weight: 600;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Tinh chỉnh màu nút */
+    .btn-primary {
+        background-color: #007bff;
+        color: white;
+    }
+
+        .btn-primary:hover {
+            background-color: #0056b3;
+            transform: translateY(-1px);
+        }
+
+    .btn-secondary {
+        background: #3782f5;
+        color: #fff !important;
+        border-radius: 8px;
+        text-decoration: none;
+        padding: 12px 28px;
+        font-size: 16px;
+        font-weight: 500;
+        border: none;
+        margin-top: 6px;
+        transition: all 0.18s;
+        box-shadow: 0 4px 10px rgba(55, 130, 245, 0.2);
+    }
+
+        .btn-secondary:hover {
+            background: #2b4c7e;
+            color: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(55, 130, 245, 0.35);
+        }
+
+    .btn-warning {
+        background-color: #ffc107;
+        color: #333;
+        cursor: default;
+    }
+
+    .btn-success {
+        background-color: #28a745;
+        color: white;
+        cursor: default;
+    }
+</style>

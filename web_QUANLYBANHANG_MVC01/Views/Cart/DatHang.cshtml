@@ -1,0 +1,198 @@
+﻿@model List<web_QUANLYBANHANG_MVC01.Models.CartItem>
+@{
+    ViewBag.Title = "Đặt hàng";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<style>
+    .checkout-container {
+        max-width: 750px; /* Tăng nhẹ max-width cho rộng rãi hơn */
+        margin: 30px auto;
+        padding: 35px 45px 40px 45px; /* Tăng padding */
+        background: #fff;
+        border-radius: 14px;
+        box-shadow: 0 6px 20px rgba(44,90,220,0.12); /* Đổ bóng mạnh hơn */
+        font-family: 'Segoe UI', Arial, Tahoma, Roboto, sans-serif;
+        color: #193143;
+        font-size: 18px;
+    }
+
+        .checkout-container h2 {
+            color: #198754; /* Màu xanh lá cây đậm hơn */
+            font-weight: 800; /* Tăng độ đậm */
+            text-align: center;
+            letter-spacing: 1px;
+            font-size: 30px; /* Tăng kích thước tiêu đề */
+            margin-bottom: 25px;
+        }
+
+    .cart-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 16px;
+        margin-bottom: 20px;
+        /* Thêm bo góc cho bảng */
+        border-radius: 8px;
+        overflow: hidden; /* Cần thiết để áp dụng border-radius */
+        box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+        .cart-table th {
+            /* Tinh chỉnh màu xanh blue đậm và rõ hơn */
+            background: linear-gradient(135deg, #007bff 0%, #3782f5 100%);
+            color: #FFFFFF;
+            font-weight: 700;
+            padding: 14px 10px; /* Tăng padding */
+            font-size: 17px;
+            border-bottom: 2px solid #0056b3; /* Đường viền header đậm hơn */
+            text-align: center;
+        }
+
+        .cart-table td {
+            border-bottom: 1px solid #e0e0e0; /* Đường viền phân cách nhạt hơn */
+            padding: 12px 9px; /* Tăng padding */
+            font-size: 15px;
+            font-weight: 500;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+            /* Tên sản phẩm, Đơn giá, Thành tiền nên nổi bật */
+            .cart-table td:nth-child(2) {
+                font-weight: 600;
+                color: #34495e;
+                text-align: left; /* Tên sản phẩm căn trái để dễ đọc */
+            }
+
+            .cart-table td:nth-child(4) {
+                text-align: right !important; /* Đơn giá căn phải */
+                font-weight: 600;
+            }
+
+            .cart-table td:nth-child(5) {
+                color: #e53935; /* Thành tiền màu đỏ nổi bật */
+                font-weight: 700;
+                font-size: 17px;
+                text-align: right;
+            }
+
+        /* Hiệu ứng hover nhẹ */
+        .cart-table tbody tr:hover {
+            background-color: #f8f9fa;
+        }
+
+
+    .cart-tongtien {
+        text-align: right;
+        font-size: 24px; /* Tăng kích thước */
+        font-weight: 700;
+        margin: 20px 0 30px 0;
+    }
+
+        .cart-tongtien span {
+            font-size: 26px;
+            font-weight: 800;
+            color: #e53935;
+        }
+
+    /* Đảm bảo nút nằm trên một hàng và căn phải */
+    .dat-hang-action {
+        text-align: right;
+        margin-top: 15px;
+    }
+
+    .btn-success {
+        background: #28a745;
+        color: #fff !important;
+        border: none;
+        border-radius: 8px;
+        padding: 12px 30px;
+        font-size: 18px;
+        font-weight: 600;
+        box-shadow: 0 4px 10px rgba(40, 167, 69, 0.3); /* Đổ bóng rõ hơn */
+        transition: all 0.22s;
+        cursor: pointer;
+    }
+
+        .btn-success:hover {
+            background: #1f8930;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(40, 167, 69, 0.4);
+        }
+
+    .btn-secondary {
+        background: #6c757d;
+        color: #fff !important;
+        border-radius: 8px;
+        text-decoration: none;
+        padding: 12px 28px;
+        font-size: 16px;
+        font-weight: 500;
+        border: none;
+        margin-right: 0; /* Xóa margin-right thừa */
+        transition: all 0.18s;
+        display: inline-block;
+    }
+
+        .btn-secondary:hover {
+            background: #444;
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+    .alert-danger {
+        background: #fde2e2;
+        color: #ad0731;
+        font-weight: 700;
+        padding: 13px 20px;
+        border-radius: 8px;
+        margin-bottom: 17px;
+        text-align: center;
+        font-size: 16px;
+    }
+</style>
+
+<div class="checkout-container">
+    <h2>🛒 XÁC NHẬN ĐẶT HÀNG</h2>
+
+    @if (!string.IsNullOrEmpty(TempData["Error"] as string))
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    <table class="cart-table">
+        <thead>
+            <tr>
+                <th>MÃ SẢN PHẨM</th>
+                <th>TÊN SẢN PHẨM</th>
+                <th>SỐ LƯỢNG</th>
+                <th>ĐƠN GIÁ</th>
+                <th>THÀNH TIỀN</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.SanPham.MASANPHAM</td>
+                    <td>@item.SanPham.TENSANPHAM</td>
+                    <td>@item.SoLuong</td>
+                    <td style="text-align:left">@String.Format("{0:N0} VND", item.SanPham.DONGIA)</td>
+                    <td>@String.Format("{0:N0} VND", item.ThanhTien)</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <h4 class="cart-tongtien">
+        Tổng tiền: <span style="color:#e53935">
+            @String.Format("{0:N0} VND", ViewBag.TongTien)
+        </span>
+    </h4>
+
+    <form action="@Url.Action("XacNhanDatHang", "Cart")" method="post" class="dat-hang-action">
+        <input type="hidden" name="makhachhang" value="@Session["MAKHACHHANG"]" />
+        <button type="submit" class="btn btn-success">✅ Xác nhận đặt hàng</button>
+        <a href="@Url.Action("Index","Cart")" class="btn btn-secondary">⬅️ Quay lại giỏ hàng</a>
+    </form>
+
+</div>

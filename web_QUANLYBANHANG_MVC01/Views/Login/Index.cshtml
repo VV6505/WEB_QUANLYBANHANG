@@ -2,21 +2,21 @@
     ViewBag.Title = "Đăng nhập hệ thống";
 }
 
-<div class="login-container" style="max-width:400px;margin:60px auto;padding:30px;border:1px solid #ccc;border-radius:12px;background:#fafafa;">
-    <h2 style="text-align:center;margin-bottom:20px;">Đăng nhập hệ thống</h2>
+<div class="login-container">
+    <h2 style="text-align:center;margin-bottom:25px;">Đăng nhập hệ thống</h2>
 
     <form method="post" action="/Login/Index">
         <div style="margin-bottom:15px;">
             <label>Tên đăng nhập</label>
-            <input type="text" name="username" class="form-control" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;" />
+            <input type="text" name="username" class="form-control" required />
         </div>
 
         <div style="margin-bottom:15px;">
             <label>Mật khẩu</label>
-            <input type="password" name="password" class="form-control" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;" />
+            <input type="password" name="password" class="form-control" required />
         </div>
 
-        <button type="submit" style="width:100%;padding:10px;background:#007bff;color:#fff;border:none;border-radius:6px;cursor:pointer;">
+        <button type="submit" class="btn-default" style="width:100%;">
             Đăng nhập
         </button>
 
@@ -26,3 +26,80 @@
         }
     </form>
 </div>
+
+<style>
+
+    /* Tạo một "card" hoặc "box" để chứa form đăng nhập */
+    .login-container {
+        max-width: 500px;
+        margin: 40px auto; /* Căn giữa và tạo khoảng cách */
+        padding: 30px;
+        /* Áp dụng background gradient đẹp mắt */
+        background: linear-gradient(135deg, #ffffff 0%, #e0f7fa 100%);
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        /* Áp dụng bóng đổ */
+        box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+        .login-container h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+    /* Tạo kiểu cho ô nhập liệu */
+    .form-control {
+        /* Đảm bảo chiều rộng 100% */
+        width: 100%;
+        border-radius: 5px;
+        padding: 10px; /* Tăng padding để input trông to hơn và dễ căn chỉnh với button */
+        margin-top: 5px;
+        height: auto;
+        border: 1px solid #ccc;
+        box-sizing: border-box; /* Quan trọng: Đảm bảo padding và border không làm tăng tổng chiều rộng vượt quá 100% */
+    }
+
+        .form-control:focus {
+            border-color: #66afe9;
+            box-shadow: 0 0 8px rgba(102, 175, 233, 0.6);
+        }
+
+    /* Nút bấm "Đăng nhập" */
+    .btn-default {
+        /* Đảm bảo chiều rộng 100% */
+        width: 100%;
+        background-color: #007bff;
+        color: #ffffff;
+        padding: 10px;
+        margin-top: 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: background-color 0.3s ease;
+    }
+
+        .btn-default:hover {
+            background-color: #0056b3;
+            color: #ffffff;
+        }
+
+    /* Thông báo lỗi */
+    .text-danger {
+        color: #dc3545; /* Màu đỏ cho lỗi */
+        font-size: 14px;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    /* Thông báo lỗi chung */
+    .validation-summary-errors {
+        background-color: #f8d7da;
+        color: #721c24;
+        border: 1px solid #f5c6cb;
+        padding: 10px 15px;
+        border-radius: 5px;
+        margin-bottom: 20px;
+    }
+</style>

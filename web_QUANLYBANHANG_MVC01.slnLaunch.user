@@ -9,6 +9,10 @@
       {
         "Path": "web_QUANLYBANHANG_RESTAPI\\web_QUANLYBANHANG_RESTAPI.csproj",
         "Action": "Start"
+      },
+      {
+        "Path": "web_QUANLYBANHANG_ADMIN\\web_QUANLYBANHANG_ADMIN.csproj",
+        "Action": "Start"
       }
     ]
   }

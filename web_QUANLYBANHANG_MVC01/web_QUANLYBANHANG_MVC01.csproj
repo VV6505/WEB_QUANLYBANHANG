@@ -144,18 +144,23 @@
     <Compile Include="App_Start\FilterConfig.cs" />
     <Compile Include="App_Start\RouteConfig.cs" />
     <Compile Include="Controllers\CartController.cs" />
-    <Compile Include="Controllers\HomeController.cs" />
     <Compile Include="Controllers\LoginController.cs" />
+    <Compile Include="Controllers\OrderController.cs" />
     <Compile Include="Controllers\SANPHAMController.cs" />
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
     <Compile Include="Models\CartItem.cs" />
+    <Compile Include="Models\CartSummaryViewModel.cs" />
+    <Compile Include="Models\CHITIETGIOHANG.cs" />
+    <Compile Include="Models\CHITIETHOADON.cs" />
     <Compile Include="Models\DC.designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
       <DependentUpon>DC.dbml</DependentUpon>
     </Compile>
+    <Compile Include="Models\GIOHANG.cs" />
+    <Compile Include="Models\HOADON.cs" />
     <Compile Include="Models\Login.cs" />
     <Compile Include="Models\PARTY.cs" />
     <Compile Include="Models\SANPHAM.cs" />
@@ -178,14 +183,14 @@
     <Content Include="Content\bootstrap.min.css" />
     <Content Include="Content\bootstrap.rtl.css" />
     <Content Include="Content\bootstrap.rtl.min.css" />
+    <Content Include="Content\css\admin.css" />
+    <Content Include="Content\css\dsSANPHAM.css" />
     <Content Include="Content\css\iecss.css" />
     <Content Include="Content\css\style.css" />
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
     <Content Include="Content\Site.css" />
     <Content Include="HINH\addtocart.gif" />
-    <Content Include="HINH\BAN1.png" />
-    <Content Include="HINH\BAN2.png" />
     <Content Include="HINH\bann1.jpg" />
     <Content Include="HINH\bann2.jpg" />
     <Content Include="HINH\bar_bg.gif" />
@@ -207,10 +212,8 @@
     <Content Include="HINH\details_box_top.gif" />
     <Content Include="HINH\details_bt_bg.gif" />
     <Content Include="HINH\details_bt_bg.png" />
-    <Content Include="HINH\download.jpg" />
     <Content Include="HINH\en.gif" />
     <Content Include="HINH\favorites.gif" />
-    <Content Include="HINH\favorites.png" />
     <Content Include="HINH\favs.gif" />
     <Content Include="HINH\favs.png" />
     <Content Include="HINH\footer_bg.gif" />
@@ -218,6 +221,7 @@
     <Content Include="HINH\header_bg.jpg" />
     <Content Include="HINH\header_divider.png" />
     <Content Include="HINH\home.png" />
+    <Content Include="HINH\ip12pro.png" />
     <Content Include="HINH\iphone.png" />
     <Content Include="HINH\laptop.gif" />
     <Content Include="HINH\laptop.png" />
@@ -241,12 +245,14 @@
     <Content Include="HINH\product_box_bottom.gif" />
     <Content Include="HINH\product_box_center.gif" />
     <Content Include="HINH\product_box_top.gif" />
+    <Content Include="HINH\SAMSUNG2.jfif" />
     <Content Include="HINH\search.gif" />
     <Content Include="HINH\services.png" />
     <Content Include="HINH\shoppingcart.png" />
     <Content Include="HINH\square-blue-add.gif" />
     <Content Include="HINH\thumb1.gif" />
     <Content Include="HINH\thumb2.gif" />
+    <Content Include="HINH\TiViLG.jpg" />
     <Content Include="HINH\top_search_bg.gif" />
     <Content Include="HINH\user_add.png" />
     <Content Include="images\addtocart.gif" />
@@ -360,6 +366,10 @@
     <Content Include="Views\SANPHAM\Add.cshtml" />
     <Content Include="Views\Cart\Index.cshtml" />
     <Content Include="Views\Login\Index.cshtml" />
+    <Content Include="Views\Cart\DatHang.cshtml" />
+    <Content Include="Views\Order\Detail.cshtml" />
+    <Content Include="Views\Order\Index.cshtml" />
+    <Content Include="Views\Cart\_CartSummary.cshtml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />

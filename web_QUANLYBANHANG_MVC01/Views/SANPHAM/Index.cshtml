@@ -2,200 +2,66 @@
 
 @{
     ViewBag.Title = "Danh sách sản phẩm";
-    Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
-<h2 class="page-title">📦 Danh sách sản phẩm</h2>
+@section Styles {
+    <link href="@Url.Content("~/Content/css/dsSANPHAM.css")" rel="stylesheet" type="text/css" />
+}
 
-<div class="actions">
-    @if (ViewBag.IsAdmin == true)
-    {
-        <a href="~/SANPHAM/Add" class="btn-add">➕ Thêm sản phẩm</a>
-    }
-</div>
+<div class="center_title_bar">Latest Products</div>
 
-<div class="product-grid">
-    @foreach (var item in Model)
-    {
-        <div class="product-card">
-            <div class="product-img">
-                <img src="@Url.Content("~/HINH/" + item.HINHANH)"
-                     alt="@item.TENSANPHAM" />
-            </div>
-            <div class="product-info">
-                <h3 class="product-title">@item.TENSANPHAM</h3>
-                <p class="product-price">@String.Format("{0:N0} ₫", item.DONGIA)</p>
-                <p class="product-qty">Kho: @item.SOLUONG</p>
-            </div>
-            <div class="product-actions">
-
-                @* Chỉ hiển thị Sửa và Xóa cho Admin *@
-                @if (ViewBag.IsAdmin == true)
-                {
-                    <a href="~/SANPHAM/Edit/@item.MASANPHAM" class="btn btn-edit">✏️ Sửa</a>
-
-                    <a href="~/SANPHAM/Delete/@item.MASANPHAM"
-                       class="btn btn-delete"
-                       onclick="return confirm('Bạn có chắc chắn muốn xóa sản phẩm này không?');">
-                        🗑️ Xóa
+@if (Model == null || !Model.Any())
+{
+    <p style="padding: 20px;">Không có sản phẩm nào trong danh mục này.</p>
+}
+else
+{
+    <div class="prod_box_wrapper">
+        @foreach (var item in Model)
+        {
+            <div class="prod_box">
+                <div class="product_title">
+                    @Html.ActionLink(item.TENSANPHAM, "Details", "SANPHAM", new { id = item.MASANPHAM }, null)
+                </div>
+                <div class="product_img">
+                    <a href="@Url.Action("Details", "SANPHAM", new { id = item.MASANPHAM })">
+                        <img src="@Url.Content("~/HINH/" + (item.HINHANH ?? "no-image.png"))" alt="@item.TENSANPHAM" border="0" />
                     </a>
+                </div>
+                <div class="prod_price">
+                    <span class="price">@string.Format("{0:N0} VND", item.DONGIA)</span>
+                </div>
+
+                @using (Html.BeginForm("AddToCart", "SANPHAM", FormMethod.Post, new { @class = "cart-form-inline" }))
+                {
+                    @Html.AntiForgeryToken()
+                    @Html.Hidden("id", item.MASANPHAM)
+
+                    @Html.Hidden("soLuong", 1)
+
+                    <div class="add-to-cart-controls-inline" style="padding: 5px; text-align: center; font-weight: bold;">
+                        <label class="quantity-label-inline" style="font-size: 15px;">Kho:</label>
+                        <span class="stock-quantity-display" style="width: 25px; display: inline-block; text-align: center; color: #2ecc71; border: 1px solid #ccc; padding: 5px; border-radius: 4px; margin-right: 5px; font-size: 15px">
+                            @item.SOLUONG
+                        </span>            
+                    </div>
                 }
 
-                @* Hiển thị Chi Tiết cho mọi người dùng đã đăng nhập *@
-                <a href="~/SANPHAM/Details/@item.MASANPHAM" class="btn btn-detail">🔍 Xem</a>
+            <div>
+                @Html.ActionLink("Details", "Details", "SANPHAM", new { id = item.MASANPHAM }, new { @class = "prod_details" })
 
+                @Html.ActionLink(
+                                        "🛒 Add cart",
+                                        "AddToCart",
+                                        "SANPHAM",
+                                        new { id = item.MASANPHAM, soLuong = 1 },
+                                        new
+                                        {
+                                            @class = "prod_details",
+                                        }
+                                    )
             </div>
-        </div>
-    }
-</div>
-
-<style>
-    /* ==== PAGE TITLE ==== */
-    .page-title {
-        text-align: center;
-        color: #2c3e50;
-        font-size: 22px;
-        font-weight: 700;
-        margin: 15px 0;
-        text-transform: uppercase;
-    }
-
-    /* ==== ADD BUTTON ==== */
-    .actions {
-        width: 90%;
-        margin: 0 auto 15px auto;
-        text-align: right;
-    }
-
-    .btn-add {
-        background-color: #27ae60;
-        color: #fff;
-        padding: 8px 14px;
-        border-radius: 6px;
-        font-size: 14px;
-        font-weight: 600;
-        text-decoration: none;
-        transition: 0.3s;
-    }
-
-        .btn-add:hover {
-            background-color: #1e8449;
+            </div>
         }
-
-    /* ==== GRID ==== */
-    .product-grid {
-        width: 90%;
-        margin: 0 auto;
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 18px;
-    }
-
-    /* ==== CARD ==== */
-    .product-card {
-        background: #fff;
-        border-radius: 10px;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-        overflow: hidden;
-        text-align: center;
-        transition: transform 0.2s ease;
-        padding-bottom: 10px;
-    }
-
-        .product-card:hover {
-            transform: translateY(-4px);
-        }
-
-    /* ==== IMAGE ==== */
-    .product-img {
-        width: 100%;
-        height: 160px;
-        overflow: hidden;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-
-        .product-img img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-    /* ==== INFO ==== */
-    .product-info {
-        padding: 10px 8px;
-    }
-
-    .product-title {
-        font-size: 14px;
-        font-weight: 600;
-        color: #2c3e50;
-        margin-bottom: 4px;
-    }
-
-    .product-price {
-        color: #e74c3c;
-        font-weight: bold;
-        margin-bottom: 4px;
-    }
-
-    .product-qty {
-        font-size: 13px;
-        color: #7f8c8d;
-    }
-
-    /* ==== ACTION BUTTONS ==== */
-    .product-actions {
-        display: flex;
-        justify-content: center;
-        gap: 6px;
-        padding-top: 4px;
-    }
-
-    .btn {
-        padding: 5px 10px;
-        border-radius: 5px;
-        color: #fff;
-        font-size: 13px;
-        text-decoration: none;
-        transition: 0.3s;
-    }
-
-    .btn-edit {
-        background-color: #f39c12;
-    }
-
-    .btn-detail {
-        background-color: #2980b9;
-    }
-
-    .btn-delete {
-        background-color: #e74c3c;
-    }
-
-    .btn-edit:hover {
-        background-color: #d68910;
-    }
-
-    .btn-detail:hover {
-        background-color: #2471a3;
-    }
-
-    .btn-delete:hover {
-        background-color: #c0392b;
-    }
-
-    /* ==== RESPONSIVE ==== */
-    @@media (max-width: 992px) {
-        .product-grid {
-            grid-template-columns: repeat(2, 1fr);
-        }
-    }
-
-    @@media (max-width: 600px) {
-        .product-grid {
-            grid-template-columns: 1fr;
-        }
-    }
-</style>
+    </div>
+}

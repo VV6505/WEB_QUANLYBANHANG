@@ -15,28 +15,30 @@ namespace web_QUANLYBANHANG_RESTAPI.Controllers
             _context = context;
         }
 
-        // -------------------------- //
-        // DÙNG GET ĐỂ XÁC THỰC TÀI KHOẢN
-        // (API trả về JSON với username và type/camelCase)
-        // -------------------------- //
+        // --------------------------
+        // XÁC THỰC TÀI KHOẢN NGƯỜI DÙNG
+        // GET api/Login?username=...&password=...
+        // --------------------------
         [HttpGet]
         public IActionResult Login(string username, string password)
         {
             if (string.IsNullOrWhiteSpace(username) || string.IsNullOrWhiteSpace(password))
                 return BadRequest("Thiếu thông tin đăng nhập.");
 
+            // Dòng code truy vấn bảng PARTYs để tìm người dùng khớp với username và password
             var user = _context.PARTYs.FirstOrDefault(u =>
                 u.USERNAME == username && u.PASSWORD == password);
 
             if (user == null)
                 return Unauthorized("Sai tên đăng nhập hoặc mật khẩu.");
 
-            // API trả về JSON (sử dụng camelCase mặc định: username, type)
+            // Dòng code trả về thông tin người dùng bao gồm PARTY_ID (dùng cho MAKHACHHANG) và TYPE_OF_PARTY
             return Ok(new
             {
                 Message = "Đăng nhập thành công!",
-                Username = user.USERNAME, // Sẽ được serialize thành "username"
-                Type = user.TYPE_OF_PARTY // Sẽ được serialize thành "type"
+                Username = user.USERNAME,
+                Type = user.TYPE_OF_PARTY,
+                Party_ID = user.PARTY_ID
             });
         }
     }

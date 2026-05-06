@@ -1,0 +1,152 @@
+﻿@model IEnumerable<web_QUANLYBANHANG_MVC01.Models.HOADON>
+
+@{
+    ViewBag.Title = "Danh sách hóa đơn";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@functions {
+    public string DichTrangThai(string trangThai)
+    {
+        switch (trangThai?.ToUpper())
+        {
+            case "DA_DAT_HANG":
+                return "Đã đặt hàng"; // 🛒 Khách vừa đặt hàng, chưa thanh toán
+            case "DA_THANH_TOAN":
+                return "Đã thanh toán"; // 💳 Đã thanh toán, chờ admin duyệt
+            case "CHUA_DUYET":
+                return "Chưa duyệt"; // ⏳ Đơn chờ duyệt
+            case "DA_DUYET":
+                return "Đã duyệt"; // 👨‍💼 Admin duyệt đơn
+            case "HOAN_THANH":
+                return "Hoàn tất"; // ✅ Đơn hàng hoàn tất
+            default:
+                return "Không xác định";
+        }
+    }
+}
+
+<h2 class="page-title">🧾 Danh sách hóa đơn của bạn</h2>
+
+<table class="table table-bordered table-striped mt-3">
+    <thead>
+        <tr>
+            <th>Mã hóa đơn</th>
+            <th>Ngày</th>
+            <th>Tổng tiền</th>
+            <th>Trạng thái</th>
+            <th>Người duyệt</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Any())
+        {
+            foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.MAHOADON</td>
+                    <td>@item.NGAY.ToString("dd/MM/yyyy")</td>
+                    <td>@item.TONGTIEN.ToString("N0") ₫</td>
+                    <td>@DichTrangThai(item.TRANGTHAI)</td>
+                    <td>@(string.IsNullOrEmpty(item.NGUOIDUYET) ? "—" : item.NGUOIDUYET)</td>
+                    <td>
+                        <a href="@Url.Action("Detail", "Order", new { id = item.MAHOADON })" class="btn btn-primary btn-sm">
+                            Xem chi tiết
+                        </a>
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr><td colspan="6" class="text-center">Bạn chưa có hóa đơn nào</td></tr>
+        }
+    </tbody>
+</table>
+
+<style>
+    .page-title {
+        font-size: 1.8rem; 
+        font-weight: 700; 
+        margin-bottom: 25px; 
+        color: #1f3a63; 
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .table {
+        width: 100%;
+        border-collapse: collapse;
+        background: #fff;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08); /* Đổ bóng nhẹ */
+        border-radius: 8px; /* Bo góc */
+        overflow: hidden; /* Cần thiết cho border-radius */
+    }
+
+        .table th {
+            /* Màu header nổi bật hơn */
+            background: linear-gradient(135deg, #3782f5 0%, #2a5298 100%);
+            color: #fff;
+            text-align: center;
+            padding: 12px 10px; 
+            font-size: 1rem;
+            font-weight: 700;
+        }
+
+        .table td {
+            padding: 12px 10px; 
+            border-bottom: 1px solid #ddd; 
+            vertical-align: middle;
+            font-size: 0.95rem;
+            color: #333;
+            text-align: center;
+        }
+
+            /* Căn chỉnh cột Tổng tiền (Giả sử là cột thứ 3) */
+            .table td:nth-child(3) {
+                font-weight: 600;
+                color: #c0392b; /* Màu đỏ cho tổng tiền */
+            }
+
+        /* Hiệu ứng hover cho dòng */
+        .table tbody tr:hover {
+            background-color: #f5f5f5;
+        }
+
+    .table-striped tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .btn {
+        border-radius: 6px;
+        padding: 8px 15px; /* Tăng padding nút */
+        font-size: 0.9rem;
+        text-decoration: none;
+        transition: all 0.2s ease;
+        font-weight: 600;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    .btn-primary {
+        background-color: #2b4c7e;
+        color: white;
+    }
+
+        .btn-primary:hover {
+            background-color: #1e3558;
+            transform: translateY(-1px);
+        }
+
+    .btn-secondary {
+        background-color: #888;
+        color: white;
+    }
+
+        .btn-secondary:hover {
+            background-color: #666;
+            transform: translateY(-1px);
+        }
+</style>
+

@@ -1,0 +1,223 @@
+﻿@model IEnumerable<web_QUANLYBANHANG_ADMIN.Models.HOADON>
+@{
+    ViewBag.Title = "Danh sách đơn hàng";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@functions {
+    public string DichTrangThai(string trangThai)
+    {
+        switch (trangThai?.ToUpper())
+        {
+            case "DA_DAT_HANG":
+                return "Đã đặt hàng";
+            case "DA_THANH_TOAN":
+                return "Đã thanh toán";
+            case "CHUA_DUYET":
+                return "Chờ duyệt";
+            case "DA_DUYET":
+                return "Đã duyệt";
+            case "HOAN_THANH":
+                return "Hoàn tất";
+            default:
+                return trangThai;
+        }
+    }
+}
+@* -------------------------------------------------- *@
+
+<h3 class="mb-3"><i class="fa fa-file-invoice"></i> Danh sách đơn hàng</h3>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<table class="table table-bordered table-hover align-middle">
+    <thead class="table-dark">
+        <tr>
+            <th>Mã hóa đơn</th>
+            <th>Khách hàng</th>
+            <th>Ngày đặt</th>
+            <th>Tổng tiền</th>
+            <th>Trạng thái</th>
+            <th>Ngày duyệt</th>
+            <th>Người duyệt</th>
+            <th>Thao tác</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Any())
+        {
+            foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.MAHOADON</td>
+                    <td>@(item.MAKHACHHANG?.ToString() ?? "-")</td>
+                    <td>@(item.NGAY?.ToString("dd/MM/yyyy HH:mm") ?? "-")</td>
+                    <td>@(item.TONGTIEN.HasValue ? item.TONGTIEN.Value.ToString("N0") + " VND" : "-")</td>
+                    <td>
+                        <span class="badge @(item.TRANGTHAI == "DA_DUYET" ? "bg-success" :
+                                                item.TRANGTHAI == "CHUA_THANH_TOAN" ? "bg-warning text-dark" :
+                                                "bg-secondary")">
+                            @* 💡 BƯỚC 2: GỌI HÀM DỊCH *@
+                            @DichTrangThai(item.TRANGTHAI)
+                        </span>
+                    </td>
+                    <td>@(item.NGAYDUYET?.ToString("dd/MM/yyyy") ?? "-")</td>
+                    <td>@(string.IsNullOrWhiteSpace(item.NGUOIDUYET) ? "-" : item.NGUOIDUYET)</td>
+                    <td style="text-align:left; justify-content:left">
+                        <a href="@Url.Action("Detail", "Order", new { id = item.MAHOADON })" class="btn btn-info btn-sm">
+                            <i class="fa fa-eye"></i> Chi tiết
+                        </a>
+
+                        @* Logic nút Duyệt (giữ nguyên điều kiện cũ) *@
+                        @if (item.TRANGTHAI == "CHUA_DUYET" || item.TRANGTHAI == "DA_THANH_TOAN")
+                        {
+                            using (Html.BeginForm("Approve", "Order", FormMethod.Post, new { style = "display:inline" }))
+                            {
+                                @Html.AntiForgeryToken()
+                                @Html.Hidden("id", item.MAHOADON)
+                                <button type="submit" class="btn btn-success btn-sm" onclick="return confirm('Duyệt đơn #' + @item.MAHOADON + '?')">
+                                    <i class="fa fa-check"></i> Duyệt
+                                </button>
+                            }
+                        }
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr><td colspan="8" class="text-center">Không có đơn hàng.</td></tr>
+        }
+    </tbody>
+</table>
+
+<style>
+    /* ------------------------------------------------------------------
+       1. TIÊU ĐỀ CHUNG
+    ------------------------------------------------------------------ */
+    .page-title {
+        font-size: 1.8rem;
+        font-weight: 700;
+        margin-bottom: 25px;
+        color: #2b4c7e; /* Đổi màu tiêu đề thành màu Primary button */
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    /* ------------------------------------------------------------------
+       2. BẢNG (TABLE)
+    ------------------------------------------------------------------ */
+    .table {
+        width: 100%;
+        border-collapse: collapse;
+        background: #fff;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1); /* Tăng đổ bóng */
+        border-radius: 10px; /* Bo góc nhiều hơn */
+        overflow: hidden;
+    }
+
+        .table th {
+            /* Màu header gradient (Giữ lại màu cũ) */
+            background: linear-gradient(135deg, #3782f5 0%, #2a5298 100%);
+            color: #fff;
+            text-align: center;
+            padding: 14px 10px; /* Tăng padding */
+            font-size: 0.95rem;
+            font-weight: 700;
+            text-transform: uppercase; /* Chữ hoa */
+            letter-spacing: 0.5px;
+        }
+
+        .table td {
+            padding: 14px 10px;
+            border-bottom: 1px solid #eee; /* Đường viền nhẹ hơn */
+            vertical-align: middle;
+            font-size: 0.9rem;
+            color: #444;
+            text-align: center;
+        }
+
+        /* Hiệu ứng hover cho dòng */
+        .table tbody tr:hover {
+            background-color: #f0f8ff; /* Màu xanh nhạt khi hover */
+            cursor: pointer;
+        }
+
+    .table-striped tr:nth-child(even) {
+        background-color: #fafafa; /* Nền trắng/xám nhạt hơn cho stripe */
+    }
+
+    /* ------------------------------------------------------------------
+       3. CÁC PHẦN TỬ RIÊNG LẺ TRONG BẢNG
+    ------------------------------------------------------------------ */
+    /* Mã Hóa đơn */
+    .invoice-id {
+        font-weight: 700;
+        color: #2b4c7e;
+    }
+
+    /* Tổng tiền */
+    .total-amount {
+        font-weight: 700;
+        color: #e74c3c; /* Màu đỏ nổi bật cho tổng tiền */
+    }
+
+    /* Nút Xem chi tiết */
+    .btn-primary {
+        background-color: #2b4c7e;
+        color: white;
+        border: none;
+        padding: 6px 12px;
+        font-size: 0.85rem;
+    }
+
+        .btn-primary:hover {
+            background-color: #1e3558;
+            transform: none; /* Bỏ transform: translateY(-1px) để hover ổn định */
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+    /* ------------------------------------------------------------------
+       4. BADGE TRẠNG THÁI TÙY CHỈNH
+    ------------------------------------------------------------------ */
+    .status-badge {
+        display: inline-block;
+        padding: 5px 10px;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        color: white;
+    }
+
+    /* Định nghĩa màu cho các trạng thái */
+    .status-warning {
+        background-color: #ffc107; /* Màu vàng */
+        color: #343a40; /* Chữ đen cho nền sáng */
+    }
+
+    .status-info {
+        background-color: #17a2b8; /* Màu xanh teal */
+    }
+
+    .status-success {
+        background-color: #28a745; /* Màu xanh lá cây */
+    }
+
+    .status-complete {
+        background-color: #6f42c1; /* Màu tím đậm cho Hoàn tất */
+    }
+
+    .status-default {
+        background-color: #6c757d; /* Màu xám */
+    }
+</style>

@@ -1,0 +1,17 @@
+﻿body {
+    background-color: #f5f6fa;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.table thead {
+    background-color: #343a40;
+    color: white;
+}
+
+.btn {
+    border-radius: 8px;
+}

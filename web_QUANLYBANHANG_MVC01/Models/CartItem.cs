@@ -5,6 +5,6 @@
         public SANPHAM SanPham { get; set; }
         public int SoLuong { get; set; }
 
-        public decimal ThanhTien => SanPham.DONGIA * SoLuong;
+        public decimal ThanhTien => (SanPham?.DONGIA ?? 0) * SoLuong;
     }
 }

@@ -1,0 +1,229 @@
+﻿@model IEnumerable<web_QUANLYBANHANG_ADMIN.Models.SANPHAM>
+@{
+    ViewBag.Title = "Danh sách sản phẩm";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="mb-3 d-flex justify-content-between align-items-center">
+    <h3>Quản lý danh sách sản phẩm</h3>
+    <a href="@Url.Action("Create","SANPHAM")" class="btn btn-success"><i class="fa fa-plus"></i> Thêm sản phẩm</a>
+</div>
+
+@if (TempData["Success"] != null)
+{<div class="alert alert-success">@TempData["Success"]</div>}
+@if (TempData["Error"] != null)
+{<div class="alert alert-danger">@TempData["Error"]</div>}
+
+<table class="table table-striped table-bordered align-middle">
+    <thead class="table-dark">
+        <tr>
+            <th style="width:70px">Mã</th>
+            <th>Tên sản phẩm</th>
+            <th style="width:300px">Mô tả</th>
+            <th style="width:120px">Đơn giá</th>
+            <th style="width:90px">Số lượng</th>
+            <th style="width:90px">Ảnh</th>
+            <th style="width:220px">Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Any())
+        {
+            foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.MASANPHAM</td>
+                    <td>@item.TENSANPHAM</td>
+                    <td>@item.MOTA</td>
+                    <td>@item.DONGIA.ToString("N0")</td>
+                    <td>@item.SOLUONG</td>
+                    <td>
+                        @if (!string.IsNullOrEmpty(item.HINHANH))
+                        {
+                            <img src="@Url.Content("~/HINH/" + System.IO.Path.GetFileName(item.HINHANH))" style="width:70px;height:50px;object-fit:cover;border-radius:4px" />
+                        }
+                    </td>
+                    <td>
+                        <a href="@Url.Action("Details", new { id = item.MASANPHAM })" class="btn btn-info btn-sm"><i class="fa fa-eye"></i> Chi tiết</a>
+                        <a href="@Url.Action("Edit", new { id = item.MASANPHAM })" class="btn btn-warning btn-sm"><i class="fa fa-pen"></i> Sửa</a>
+
+                        @using (Html.BeginForm("Delete", "SANPHAM", FormMethod.Post, new { @style = "display:inline" }))
+                        {
+                            @Html.AntiForgeryToken()
+                            @Html.Hidden("id", item.MASANPHAM)
+                            <button type="submit" class="btn btn-danger btn-sm" onclick="return confirm('Xác nhận xóa?')">
+                                <i class="fa fa-trash"></i> Xóa
+                            </button>
+                        }
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr><td colspan="7" class="text-center">Không có sản phẩm</td></tr>
+        }
+    </tbody>
+</table>
+
+<style>
+    /* -------------------- ADMIN PRODUCT LIST CSS -------------------- */
+
+    /* Cải thiện tiêu đề trang */
+    h3 {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: #1f3a63;
+        margin: 0;
+    }
+
+    /* Cải thiện tổng thể bảng */
+    .table {
+        background: #fff;
+        border-collapse: separate;
+        border-spacing: 0;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        border-radius: 8px;
+        overflow: hidden;
+        table-layout: fixed;
+        width: 100%;
+    }
+
+    /* Header Bảng */
+    .table-dark {
+        background: #1f2937 !important;
+        color: #fff;
+    }
+
+        .table-dark th {
+            padding: 15px 10px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            border: none;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+            /*Thiết lập width cố định trên HEADER để kiểm soát chiều rộng cột */
+            .table-dark th:nth-child(1) {
+                width: 70px;
+            }
+            /* Mã */
+            .table-dark th:nth-child(2) {
+                width: 200px;
+            }
+            /* Tên sản phẩm */
+            .table-dark th:nth-child(3) {
+                width: auto;
+            }
+            /* Mô tả */
+            .table-dark th:nth-child(4) {
+                width: 120px;
+            }
+            /* Đơn giá */
+            .table-dark th:nth-child(5) {
+                width: 90px;
+            }
+            /* Số lượng */
+            .table-dark th:nth-child(6) {
+                width: 90px;
+            }
+            /* Ảnh */
+            .table-dark th:nth-child(7) {
+                width: 220px;
+            }
+    /* Hành động */
+
+
+    /* Dữ liệu Bảng (Body) */
+    .table tbody td {
+        padding: 12px 10px;
+        font-size: 0.95rem;
+        color: #333;
+        border-top: 1px solid #e5e7eb;
+        vertical-align: top; /* Căn trên để nội dung dài không làm lệch */
+        text-align: center;
+        justify-content: center;
+    }
+
+        /* Tinh chỉnh cột Tên sản phẩm */
+        .table tbody td:nth-child(2) {
+            text-align: left !important;
+            font-weight: 600;
+            color: #3b82f6;
+            /* 💡 Tăng max-width để tên không bị co quá mức */
+            max-width: 200px;
+        }
+
+        /* Tinh chỉnh Đơn giá */
+        .table tbody td:nth-child(4) {
+            font-weight: 600;
+            color: #b91c1c;
+        }
+
+        /* Cột Hành động */
+        .table tbody td:last-child {
+            display: flex;
+            gap: 5px;
+            align-items: center;
+            justify-content: center;
+            min-height: 74px;
+        }
+
+            .table tbody td:last-child > form {
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+
+    /* Style chung cho nút */
+    .table .btn {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        border-radius: 6px;
+        transition: all 0.2s;
+    }
+
+        .table .btn i {
+            margin-right: 4px;
+        }
+
+    /* Tinh chỉnh màu nút */
+    .btn-success {
+        background-color: #10b981 !important;
+        border-color: #10b981 !important;
+        font-weight: 700;
+    }
+
+        .btn-success:hover {
+            background-color: #059669 !important;
+        }
+
+    .btn-info {
+        background-color: #3b82f6 !important;
+        border-color: #3b82f6 !important;
+    }
+
+        .btn-info:hover {
+            background-color: #2563eb !important;
+        }
+
+    .btn-warning {
+        background-color: #f59e0b !important;
+        border-color: #f59e0b !important;
+        color: #fff !important;
+    }
+
+        .btn-warning:hover {
+            background-color: #d97706 !important;
+        }
+
+    .btn-danger {
+        background-color: #ef4444 !important;
+        border-color: #ef4444 !important;
+    }
+
+        .btn-danger:hover {
+            background-color: #dc2626 !important;
+        }
+</style>

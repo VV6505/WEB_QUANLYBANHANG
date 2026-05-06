@@ -1,0 +1,198 @@
+﻿@{
+    Layout = null;
+    var adminName = Session["AdminUsername"] ?? "Admin";
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewBag.Title - Admin</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+    <style>
+        /* -------------------- GENERAL & BASE STYLES -------------------- */
+        body {
+            background: #f1f5f9; /* Light, modern background */
+            font-family: 'Inter', 'Segoe UI', sans-serif; /* Prioritize a modern font if available */
+            margin: 0;
+            padding: 0;
+            color: #1f2937;
+        }
+
+        /* -------------------- SIDEBAR STYLES -------------------- */
+        .sidebar {
+            width: 240px; /* Slightly wider sidebar */
+            position: fixed;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            background: #111827; /* Darker, sleek black */
+            color: #fff;
+            padding-top: 30px; /* More space at the top */
+            box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+            transition: width 0.3s;
+        }
+
+            .sidebar .text-center {
+                padding: 0 18px 25px 18px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Separator line */
+                margin-bottom: 15px !important;
+            }
+
+            .sidebar h4 {
+                font-weight: 800; /* Bolder ADMIN title */
+                letter-spacing: 1px;
+                font-size: 1.5rem;
+                color: #4f46e5 !important; /* Accent color for the title */
+            }
+
+            .sidebar small {
+                color: #9ca3af !important;
+            }
+
+            .sidebar a {
+                color: #cbd5e1;
+                display: flex; /* Use flex for icon alignment */
+                align-items: center;
+                padding: 14px 25px; /* Increased padding */
+                text-decoration: none;
+                transition: 0.2s;
+                font-size: 0.95rem;
+                border-left: 3px solid transparent; /* Space for active indicator */
+            }
+
+            .sidebar i {
+                font-size: 1.1rem;
+                min-width: 25px; /* Fixed width for icons */
+                text-align: center;
+            }
+
+            .sidebar a:hover {
+                background: rgba(255, 255, 255, 0.05);
+                color: #fff;
+            }
+
+            .sidebar a.active {
+                background: #1f2937 !important; /* Darker background for active */
+                color: #fff !important;
+                border-left: 3px solid #4f46e5 !important; /* Accent border for active item */
+            }
+
+            /* Logout button adjustments */
+            .sidebar > div:last-child > a {
+                background: #111827;
+                color: #e74c3c !important; /* Red color for logout */
+                border-top: none !important;
+                border-left: 3px solid transparent !important;
+                padding: 14px 25px;
+            }
+
+                .sidebar > div:last-child > a:hover {
+                    background: rgba(231, 76, 60, 0.1); /* Light red hover */
+                    border-left: 3px solid #e74c3c !important;
+                    color: #fff !important;
+                }
+
+        /* -------------------- MAIN CONTENT & TOP BAR -------------------- */
+        .main {
+            margin-left: 240px; /* Adjust margin to match new sidebar width */
+            padding: 25px; /* Increased padding */
+        }
+
+        .topbar {
+            background: #fff;
+            padding: 14px 20px; /* Increased padding */
+            border-radius: 10px; /* Smoother corners */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* Clearer shadow */
+            margin-bottom: 25px; /* More separation */
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid #4f46e5; /* Accent line */
+        }
+
+            .topbar h5 {
+                font-size: 1.2rem;
+                color: #374151;
+                font-weight: 600;
+            }
+
+            .topbar .badge {
+                background-color: #4f46e5 !important; /* Use accent color for user badge */
+                color: #fff;
+                padding: 8px 12px;
+                font-size: 0.9rem;
+                font-weight: 600;
+                border-radius: 20px;
+            }
+
+        .container-fluid {
+            padding: 0; /* Remove default container padding inside main */
+        }
+
+        /* -------------------- FOOTER -------------------- */
+        footer {
+            margin-top: 40px;
+            padding-top: 15px;
+            border-top: 1px solid #e5e7eb;
+            color: #9ca3af;
+            font-size: 0.85rem;
+            text-align: center;
+            color: #3782f5;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="text-center mb-3">
+            <h4 style="color:#fff; margin:0;">ADMIN</h4>
+            <small style="color:#9ca3af;">Quản trị hệ thống</small>
+        </div>
+
+        <!-- MENU CHÍNH -->
+        <a href="@Url.Action("Index","SANPHAM")" class="@(ViewBag.ActiveMenu == "Product" ? "active" : "")">
+            <i class="fa fa-box"></i> &nbsp; Quản lý sản phẩm
+        </a>
+        <a href="@Url.Action("Index","Order")" class="@(ViewBag.ActiveMenu == "Order" ? "active" : "")">
+            <i class="fa fa-file-invoice"></i> &nbsp; Duyệt đơn hàng
+        </a>
+        <a href="#"><i class="fa fa-users"></i> &nbsp; Khách hàng</a>
+        <a href="#"><i class="fa fa-chart-line"></i> &nbsp; Báo cáo</a>
+
+        <!-- ĐĂNG XUẤT -->
+        <div style="position:absolute; bottom:20px; width:100%;">
+            <a href="@Url.Action("Logout", "Login")" style="border-top:1px solid rgba(255,255,255,0.1); margin-top:10px; padding-top:10px;">
+                <i class="fa fa-sign-out-alt"></i> &nbsp; Đăng xuất
+            </a>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="topbar">
+            <div>
+                <h5 style="margin:0;">@ViewBag.Title</h5>
+            </div>
+            <div>
+                <span class="badge bg-secondary">
+                    <i class="fa fa-user"></i> @adminName
+                </span>
+            </div>
+        </div>
+
+        <div class="container-fluid">
+            @RenderBody()
+        </div>
+
+        <footer>
+            <hr />
+            © 2025 - Hệ thống quản lý bán hàng
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -242,13 +242,15 @@ PRIMARY KEY CLUSTERED
 ) ON [PRIMARY]
 
 GO
+-----------------------------------
+------------------------------------
 /****** Object:  Table [dbo].[tbHOADON]    Script Date: 20/09/2023 2:22:06 CH ******/
 SET ANSI_NULLS ON
 GO
 SET QUOTED_IDENTIFIER ON
 GO
 CREATE TABLE [dbo].[tbHOADON](
-	[MAHOADON] [int] NOT NULL,
+	[MAHOADON] [int] IDENTITY(1,1) NOT NULL,
 	[MAKHACHHANG] [numeric](18, 0) NULL,
 	[NGAY] [datetime] NULL,
 	[TONGTIEN] [numeric](18, 0) NULL,
@@ -269,7 +271,7 @@ CREATE TABLE [dbo].[tbKHANHHANG](
 	[HOTEN] [nvarchar](50) NULL,
 	[NGAYSINH] [date] NULL,
 	[GIOITINH] [nvarchar](6) NULL,
-	[EMAIL] [nchar](10) NULL,
+	[EMAIL] [nchar](30) NULL,
 	[DIACHI] [nvarchar](200) NULL,
 	[TAIKHOAN] [nvarchar](50) NULL,
 	[MATKHAU] [nvarchar](50) NULL,
@@ -309,7 +311,7 @@ INSERT [dbo].[tbDANHMUC] ([MADANHMUC], [TENDANHMUC], [DANHMUCCHA], [MOTA]) VALUE
 GO
 INSERT [dbo].[tbDANHMUC] ([MADANHMUC], [TENDANHMUC], [DANHMUCCHA], [MOTA]) VALUES (3, N'Điện Thoại', 0, NULL)
 GO
-INSERT [dbo].[tbDANHMUC] ([MADANHMUC], [TENDANHMUC], [DANHMUCCHA], [MOTA]) VALUES (4, N'Iphome', 2, NULL)
+INSERT [dbo].[tbDANHMUC] ([MADANHMUC], [TENDANHMUC], [DANHMUCCHA], [MOTA]) VALUES (4, N'Iphone', 2, NULL)
 GO
 INSERT [dbo].[tbDANHMUC] ([MADANHMUC], [TENDANHMUC], [DANHMUCCHA], [MOTA]) VALUES (5, N'SamSung', 2, NULL)
 GO
@@ -322,28 +324,27 @@ GO
 SET IDENTITY_INSERT [dbo].[tbSANPHAM] ON 
 
 GO
-INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (7, N'Laptop Dell Vostro 3420 I5', CAST(2000 AS Numeric(18, 0)), CAST(10 AS Numeric(18, 0)), N'laptop.gif', N'CPU: Intel® Core i5-1135G7 (upto 4.20 GHz, 8MB)
+INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (7, N'Laptop Dell Vostro 3420 I5', CAST(200000 AS Numeric(18, 0)), CAST(10 AS Numeric(18, 0)), N'laptop.gif', N'CPU: Intel® Core i5-1135G7 (upto 4.20 GHz, 8MB)
 RAM: 8GB(8GBx1) DDR4 3200MHz (2 khe)
 Ổ cứng: 256GB M.2 256GB PCIe NVMe + 1x2.5"(HDD/SSD)
 VGA: Intel Iris Xe Graphics', 1)
 GO
-INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (8, N'THINKPAD W510 i7 EXTREME', CAST(300 AS Numeric(18, 0)), CAST(1 AS Numeric(18, 0)), N'laptop.gif', N'CPU: Intel® Core i5-1135G7 (upto 4.20 GHz, 8MB)
+INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (8, N'THINKPAD W510 i7 EXTREME', CAST(300000 AS Numeric(18, 0)), CAST(10 AS Numeric(18, 0)), N'laptop.gif', N'CPU: Intel® Core i5-1135G7 (upto 4.20 GHz, 8MB)
 RAM: 8GB(8GBx1) DDR4 3200MHz (2 khe)
 Ổ cứng: 256GB M.2 256GB PCIe NVMe + 1x2.5"(HDD/SSD)
 VGA: Intel Iris Xe Graphics', 1)
 GO
-INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (9, N'THINKPAD W510 i7 EXTREME', CAST(300 AS Numeric(18, 0)), CAST(1 AS Numeric(18, 0)), N'laptop.gif', N'CPU: Intel® Core i5-1135G7 (upto 4.20 GHz, 8MB)', 1)
+INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (9, N'THINKPAD W510 i7 EXTREME', CAST(300000 AS Numeric(18, 0)), CAST(10 AS Numeric(18, 0)), N'laptop.gif', N'CPU: Intel® Core i5-1135G7 (upto 4.20 GHz, 8MB)', 1)
 GO
-INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (10, N'THINKPAD W510 i7 EXTREME', CAST(500 AS Numeric(18, 0)), CAST(1 AS Numeric(18, 0)), N'laptop.gif', N'CPU: Intel® Core i5-1135G7 (upto 4.20 GHz, 8MB)', 1)
+INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (10, N'THINKPAD W510 i7 EXTREME', CAST(500000 AS Numeric(18, 0)), CAST(10 AS Numeric(18, 0)), N'laptop.gif', N'CPU: Intel® Core i5-1135G7 (upto 4.20 GHz, 8MB)', 1)
 GO
-INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (11, N'Laptop Dell Vostro 3420 I5', CAST(300 AS Numeric(18, 0)), CAST(1 AS Numeric(18, 0)), N'laptop.gif', N'CPU: Intel® Core i5-1135G7 (upto 4.20 GHz, 8MB)', 1)
+INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (11, N'Laptop Dell Vostro 3420 I5', CAST(300000 AS Numeric(18, 0)), CAST(10 AS Numeric(18, 0)), N'laptop.gif', N'CPU: Intel® Core i5-1135G7 (upto 4.20 GHz, 8MB)', 1)
 GO
-INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (12, N'Laptop Dell Vostro 3420 I5', CAST(100 AS Numeric(18, 0)), CAST(1 AS Numeric(18, 0)), N'laptop.gif', N'CPU: Intel® Core i5-1135G7 (upto 4.20 GHz, 8MB)', 1)
+INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (12, N'Laptop Dell Vostro 3420 I5', CAST(100000 AS Numeric(18, 0)), CAST(10 AS Numeric(18, 0)), N'laptop.gif', N'CPU: Intel® Core i5-1135G7 (upto 4.20 GHz, 8MB)', 1)
 GO
-INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (53, N'Samsung z10', CAST(430000 AS Numeric(18, 0)), CAST(111 AS Numeric(18, 0)), N'SAMSUNG2.jfif', N'Thiáº¿t káº¿ tá»i giáº£n nhÆ°ng khÃ´ng kÃ©m pháº§n hÃºt máº¯t
-ÄÃ¡p á»©ng tá»t má»i tÃ¡c vá»¥ hÃ ng ngÃ y
-KhÃ¡m phÃ¡ má»i thá»© nhá» cá»¥m camera áº¥n tÆ°á»£ng
-Tráº£i nghiá»m ngÃ y dÃ i, khÃ´ng lo vá» pin', 3)
+INSERT [dbo].[tbSANPHAM] ([MASANPHAM], [TENSANPHAM], [DONGIA], [SOLUONG], [HINHANH], [MOTA], [MADANHMUC]) VALUES (53, N'Samsung z10', CAST(430000 AS Numeric(18, 0)), CAST(20 AS Numeric(18, 0)), N'SAMSUNG2.jfif', N'Thiết kế tối giản nhưng không kém phần hút mắt, Đáp ứng tốt mọi tác vụ hằng ngày 
+Khám phá mọi thứ nhờ cụm camera ấn tượng, 
+Trải nghiệm ngày dài, không lo về pin', 3)
 GO
 SET IDENTITY_INSERT [dbo].[tbSANPHAM] OFF
 GO
@@ -444,6 +445,24 @@ EXEC psGetTableSANPHAM NULL;
 
 GO
 
+-- Xóa thủ tục cũ đi để tránh lỗi
+DROP PROCEDURE IF EXISTS psGetTableDANHMUC_byID;
+GO
+
+-- Tạo lại thủ tục với câu SELECT đã được sửa, bỏ đi transaction không cần thiết
+CREATE PROC [dbo].[psGetTableDANHMUC_byID] (@MADANHMUC INT)
+AS
+BEGIN
+    SET NOCOUNT ON; -- Thêm dòng này để không trả về thông báo "(x rows affected)"
+
+    IF(@MADANHMUC IS NULL)
+        -- Sửa lại: Dùng SELECT * để lấy tất cả các cột khớp với model
+        SELECT * FROM tbDANHMUC;
+    ELSE
+        SELECT * FROM tbDANHMUC WHERE MADANHMUC = @MADANHMUC;
+END
+GO
+
 USE [dbQUANLYBANHANG]
 GO
 CREATE proc [dbo].[psGetTableDANHMUC] (@MADANHMUC INT)
@@ -462,6 +481,7 @@ GO
 EXEC psGetTableDANHMUC NULL;
 SELECT TOP 5 * FROM tbSANPHAM
 GO
+
 USE [dbQUANLYBANHANG]
 GO
 
@@ -478,9 +498,9 @@ GO
 INSERT INTO [dbo].[PARTY] 
     (TYPE_OF_PARTY, DEPARTMENT_ID, USERNAME, PASSWORD, USERNAME_H, PASSWORD_H)
 VALUES
-    (N'NGUOI_DUNG', 1, N'user123', N'pass123', 
-        CONVERT(nvarchar(300), HASHBYTES('SHA2_256', N'user123'), 2), 
-        CONVERT(nvarchar(300), HASHBYTES('SHA2_256', N'pass123'), 2)),
+    (N'NGUOI_DUNG', 1, N'user1', N'123', 
+        CONVERT(nvarchar(300), HASHBYTES('SHA2_256', N'user1'), 2), 
+        CONVERT(nvarchar(300), HASHBYTES('SHA2_256', N'123'), 2)),
     (N'ADMIN', 1, N'admin', N'admin123', 
         CONVERT(nvarchar(300), HASHBYTES('SHA2_256', N'admin'), 2), 
         CONVERT(nvarchar(300), HASHBYTES('SHA2_256', N'admin123'), 2));
@@ -539,4 +559,173 @@ select *from tbSANPHAM
 select *from PARTY
 go 
 
+-------------------
+-------------------
 
+/* ======================================================
+   ⚙️ CẤU HÌNH SQL SERVER (bắt buộc để tạo computed column)
+====================================================== */
+SET ANSI_NULLS ON;
+SET QUOTED_IDENTIFIER ON;
+SET ANSI_PADDING ON;
+GO
+
+
+/* ======================================================
+   1️⃣ BẢNG GIỎ HÀNG
+====================================================== */
+IF OBJECT_ID('dbo.tbGIOHANG', 'U') IS NULL
+BEGIN
+    CREATE TABLE dbo.tbGIOHANG
+    (
+        MAGIOHANG INT IDENTITY(1,1) PRIMARY KEY,
+        MAKHACHHANG INT NOT NULL,
+        NGAYTAO DATETIME DEFAULT GETDATE(),
+        TRANGTHAI NVARCHAR(30) DEFAULT N'CHUA_THANH_TOAN'
+    );
+END;
+GO
+
+-- RÀNG BUỘC GIÁ TRỊ TRẠNG THÁI HỢP LỆ
+IF NOT EXISTS (SELECT * FROM sys.check_constraints WHERE name = 'CK_tbGIOHANG_TRANGTHAI')
+BEGIN
+    ALTER TABLE dbo.tbGIOHANG
+    ADD CONSTRAINT CK_tbGIOHANG_TRANGTHAI
+    CHECK (TRANGTHAI IN (N'CHUA_THANH_TOAN', N'DA_DAT_HANG', N'DA_THANH_TOAN'));
+END;
+GO
+
+
+/* ======================================================
+   2️⃣ BẢNG CHI TIẾT GIỎ HÀNG
+   ✅ Dùng DONGIA thực tế để tính THANHTIEN
+====================================================== */
+IF OBJECT_ID('dbo.tbCHITIETGIOHANG', 'U') IS NOT NULL
+    DROP TABLE dbo.tbCHITIETGIOHANG;
+GO
+
+CREATE TABLE dbo.tbCHITIETGIOHANG
+(
+    MAGIOHANG INT NOT NULL,
+    MASANPHAM INT NOT NULL,
+    SOLUONG INT NOT NULL CHECK (SOLUONG > 0),
+    DONGIA DECIMAL(18,2) NOT NULL,
+    THANHTIEN AS (SOLUONG * DONGIA) PERSISTED,
+    CONSTRAINT PK_tbCHITIETGIOHANG PRIMARY KEY (MAGIOHANG, MASANPHAM),
+    CONSTRAINT FK_GH_GIOHANG FOREIGN KEY (MAGIOHANG) REFERENCES dbo.tbGIOHANG(MAGIOHANG) ON DELETE CASCADE,
+    CONSTRAINT FK_GH_SANPHAM FOREIGN KEY (MASANPHAM) REFERENCES dbo.tbSANPHAM(MASANPHAM)
+);
+GO
+
+
+/* ======================================================
+   CẬP NHẬT CỘT & RÀNG BUỘC TRẠNG THÁI HÓA ĐƠN
+====================================================== */
+
+-- 1️⃣ XÓA RÀNG BUỘC CŨ (nếu có)
+IF EXISTS (SELECT * FROM sys.check_constraints WHERE name = 'CK_tbHOADON_TRANGTHAI')
+    ALTER TABLE dbo.tbHOADON DROP CONSTRAINT CK_tbHOADON_TRANGTHAI;
+GO
+
+-- 2️⃣ THÊM CÁC CỘT (nếu chưa có)
+IF COL_LENGTH('dbo.tbHOADON', 'TRANGTHAI') IS NULL
+    ALTER TABLE dbo.tbHOADON ADD TRANGTHAI NVARCHAR(30) DEFAULT N'DA_DAT_HANG';
+IF COL_LENGTH('dbo.tbHOADON', 'NGAYDUYET') IS NULL
+    ALTER TABLE dbo.tbHOADON ADD NGAYDUYET DATETIME NULL;
+IF COL_LENGTH('dbo.tbHOADON', 'NGUOIDUYET') IS NULL
+    ALTER TABLE dbo.tbHOADON ADD NGUOIDUYET NVARCHAR(50) NULL;
+GO
+
+-- 3️⃣ TẠO RÀNG BUỘC CHECK CHO TRẠNG THÁI HỢP LỆ
+ALTER TABLE dbo.tbHOADON
+ADD CONSTRAINT CK_tbHOADON_TRANGTHAI
+CHECK (TRANGTHAI IN (
+    N'DA_DAT_HANG',   -- 🛒 Khách vừa đặt hàng, chưa thanh toán
+    N'DA_THANH_TOAN', -- 💳 Đã thanh toán, chờ admin duyệt
+    N'CHUA_DUYET',    -- ⏳ Đơn chờ duyệt (có thể dùng song song với "đã thanh toán")
+    N'DA_DUYET',      -- 👨‍💼 Admin duyệt đơn
+    N'HOAN_THANH'     -- ✅ Đơn hàng hoàn tất
+));
+GO
+
+GO
+
+
+/* ======================================================
+   4️⃣ DỮ LIỆU MẪU (tbKHANHHANG)
+====================================================== */
+IF NOT EXISTS (SELECT 1 FROM dbo.tbKHANHHANG WHERE MAKHACHHANG = 1)
+BEGIN
+    INSERT INTO dbo.tbKHANHHANG 
+    (MAKHACHHANG, HOTEN, NGAYSINH, GIOITINH, EMAIL, DIACHI, TAIKHOAN, MATKHAU)
+    VALUES 
+    (1, N'Nguyễn Văn A', '1995-05-12', N'Nam', 'vana@gmail.com', N'Đà Nẵng', N'user123', N'pass123');
+END;
+GO
+
+
+/* ======================================================
+   5️⃣ THÊM GIỎ HÀNG VÀ CHI TIẾT GIỎ HÀNG MẪU
+====================================================== */
+IF NOT EXISTS (SELECT 1 FROM dbo.tbGIOHANG WHERE MAKHACHHANG = 1)
+BEGIN
+    INSERT INTO dbo.tbGIOHANG (MAKHACHHANG, TRANGTHAI)
+    VALUES (1, N'CHUA_THANH_TOAN');
+END;
+
+DECLARE @magh INT = (SELECT TOP 1 MAGIOHANG FROM dbo.tbGIOHANG WHERE MAKHACHHANG = 1);
+
+IF NOT EXISTS (SELECT 1 FROM dbo.tbCHITIETGIOHANG WHERE MAGIOHANG = @magh)
+BEGIN
+    INSERT INTO dbo.tbCHITIETGIOHANG (MAGIOHANG, MASANPHAM, SOLUONG, DONGIA)
+    SELECT @magh, MASANPHAM, 2, DONGIA
+    FROM dbo.tbSANPHAM WHERE MASANPHAM = 1;
+END;
+GO
+
+
+
+SELECT * FROM tbGIOHANG WHERE TRANGTHAI = N'CHUA_THANH_TOAN';
+
+-- ========================================
+-- 1️⃣ Xóa khóa ngoại trong bảng HOADON
+-- ========================================
+IF EXISTS (SELECT * FROM sys.foreign_keys WHERE name = 'FK_tbHOADON_tbKHANHHANG')
+    ALTER TABLE tbHOADON DROP CONSTRAINT FK_tbHOADON_tbKHANHHANG;
+
+IF EXISTS (SELECT * FROM sys.foreign_keys WHERE name = 'FK_tbHOADON_PARTY')
+    ALTER TABLE tbHOADON DROP CONSTRAINT FK_tbHOADON_PARTY;
+
+
+-- ========================================
+-- 2️⃣ Xóa khóa chính trong bảng KHANHHANG
+-- ========================================
+ALTER TABLE tbKHANHHANG DROP CONSTRAINT PK_tbKHANHHANG;
+
+
+-- ========================================
+-- 3️⃣ Chuyển kiểu dữ liệu MAKHACHHANG → INT
+-- ========================================
+ALTER TABLE tbKHANHHANG
+ALTER COLUMN MAKHACHHANG INT NOT NULL;
+
+ALTER TABLE tbHOADON
+ALTER COLUMN MAKHACHHANG INT NULL;
+
+
+-- ========================================
+-- 4️⃣ Tạo lại khóa chính và khóa ngoại
+-- ========================================
+ALTER TABLE tbKHANHHANG
+ADD CONSTRAINT PK_tbKHANHHANG PRIMARY KEY (MAKHACHHANG);
+
+ALTER TABLE tbHOADON
+ADD CONSTRAINT FK_tbHOADON_tbKHANHHANG
+FOREIGN KEY (MAKHACHHANG) REFERENCES tbKHANHHANG(MAKHACHHANG);
+
+
+select *from tbGIOHANG
+SELECT * FROM tbGIOHANG WHERE MAKHACHHANG = 1;
+select *from tbCHITIETGIOHANG 
+
+select *from tbSANPHAM

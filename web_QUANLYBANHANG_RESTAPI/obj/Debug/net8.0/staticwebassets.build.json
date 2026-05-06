@@ -1,12 +1,1 @@
-{
-  "Version": 1,
-  "Hash": "B61hQgn6KALB3jXUfyK8pOgRqrQoSYO4d7bsNyCJgqo=",
-  "Source": "web_QUANLYBANHANG_RESTAPI",
-  "BasePath": "_content/web_QUANLYBANHANG_RESTAPI",
-  "Mode": "Default",
-  "ManifestType": "Build",
-  "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": [],
-  "Endpoints": []
-}
+{"Version":1,"Hash":"B61hQgn6KALB3jXUfyK8pOgRqrQoSYO4d7bsNyCJgqo=","Source":"web_QUANLYBANHANG_RESTAPI","BasePath":"_content/web_QUANLYBANHANG_RESTAPI","Mode":"Default","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}

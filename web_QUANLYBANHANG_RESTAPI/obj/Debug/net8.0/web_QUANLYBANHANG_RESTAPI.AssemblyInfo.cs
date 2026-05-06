@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("web_QUANLYBANHANG_RESTAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+28096264c16460de34c155b524c03d36d2600391")]
 [assembly: System.Reflection.AssemblyProductAttribute("web_QUANLYBANHANG_RESTAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("web_QUANLYBANHANG_RESTAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

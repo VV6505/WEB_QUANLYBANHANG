@@ -1,174 +1,78 @@
 ﻿@model web_QUANLYBANHANG_MVC01.Models.SANPHAM
 
+
 @{
     ViewBag.Title = "Chi tiết sản phẩm";
     Layout = "~/Views/Shared/_Layout.cshtml";
 }
 
-<div class="center_content">
-    <div class="center_title_bar">Chi tiết sản phẩm</div>
+@section Styles {
+    <link href="@Url.Content("~/Content/css/ProductPages.css")" rel="stylesheet" type="text/css" />
+}
 
-    <div class="product_detail_box">
-        <div class="product_image">
-            <img src="~/HINH/@Model.HINHANH" alt="@Model.TENSANPHAM" />
+<div class="center_content">
+    <div class="product-details-container">
+        <div class="details-header">
+            <h1 class="details-title">👁️ Chi tiết sản phẩm</h1>
+            <p class="details-subtitle">Thông tin chi tiết về sản phẩm</p>
         </div>
 
-        <div class="product_info">
-            <h3>@Model.TENSANPHAM</h3>
-            <p><strong>Mã sản phẩm:</strong> @Model.MASANPHAM</p>
-            <p><strong>Đơn giá:</strong> <span class="price">@String.Format("{0:0,0}", Model.DONGIA) VNĐ</span></p>
-            <p><strong>Số lượng:</strong> @Model.SOLUONG</p>
-            <p><strong>Mô tả:</strong> @Model.MOTA</p>
-
-            <div class="product_buttons text-center mt-3">
-                <a href="@Url.Action("Index", "SANPHAM")" class="btn_back">← Quay lại</a>
-                <a href="@Url.Action("ThemVaoGio", "Cart", new { id = Model.MASANPHAM })" class="btn_cart">🛒 Thêm vào giỏ</a>
+        <div class="product-details-card">
+            <div class="product-image-section">
+                @if (!string.IsNullOrEmpty(Model.HINHANH))
+                {
+                    <img src="@Url.Content("~/HINH/" + Model.HINHANH)" alt="@Model.TENSANPHAM" class="product-main-image" />
+                }
+                else
+                {
+                    <div class="no-image-large">
+                        <i class="no-image-icon">📷</i>
+                        <span>Chưa có hình ảnh</span>
+                    </div>
+                }
             </div>
 
+            <div class="product-info-section">
+                <div class="product-header">
+                    <h2 class="product-name">@Model.TENSANPHAM</h2>
+                    <div class="product-price">@String.Format("{0:N0}", Model.DONGIA) VND</div>
+                </div>
+
+                <div class="product-details-grid">
+                    <div class="detail-item">
+                        <div class="detail-label"><i class="detail-icon">🏷️</i> Tên sản phẩm</div>
+                        <div class="detail-value">@Model.TENSANPHAM</div>
+                    </div>
+
+                    <div class="detail-item">
+                        <div class="detail-label"><i class="detail-icon">💰</i> Đơn giá</div>
+                        <div class="detail-value price-value">@String.Format("{0:N0}", Model.DONGIA) VND</div>
+                    </div>
+
+                    <div class="detail-item">
+                        <div class="detail-label"><i class="detail-icon">📦</i> Số lượng</div>
+                        <div class="detail-value quantity-value">@Model.SOLUONG</div>
+                    </div>
+
+                    <div class="detail-item">
+                        <div class="detail-label"><i class="detail-icon">🖼️</i> Hình ảnh</div>
+                        <div class="detail-value">@Model.HINHANH</div>
+                    </div>
+
+                    @if (!string.IsNullOrEmpty(Model.MOTA))
+                    {
+                        <div class="detail-item full-width">
+                            <div class="detail-label"><i class="detail-icon">📝</i> Mô tả</div>
+                            <div class="detail-value description-value">@Model.MOTA</div>
+                        </div>
+                    }
+                </div>
+
+                <div class="product-actions" style="margin-top: 20px;">
+                    <a href="@Url.Action("Index", "SANPHAM")" class="action-btn btn-back">⬅️ Quay lại danh sách</a>
+                    <a href="@Url.Action("ThemVaoGio", "Cart", new { id = Model.MASANPHAM })" class="action-btn btn-details">🛒 Thêm vào giỏ</a>
+                </div>
+            </div>
         </div>
     </div>
-</div>
-
-<style>
-    /* Toàn khối trung tâm */
-    .center_content {
-        width: 52%; /* Giảm nhẹ để không đẩy sidebar */
-        margin: 0 auto;
-        padding: 8px;
-        font-family: "Segoe UI", sans-serif;
-        color: #333;
-    }
-
-    .center_title_bar {
-        font-weight: bold;
-        font-size: 15px;
-        color: #1a73e8;
-        text-align: center;
-        margin-bottom: 12px;
-        text-transform: uppercase;
-        border-bottom: 2px solid #1a73e8;
-        width: fit-content;
-        margin-left: auto;
-        margin-right: auto;
-        padding: 2px 10px;
-        letter-spacing: 0.5px;
-    }
-
-    /* Card sản phẩm */
-    .product_detail_box {
-        display: flex;
-        align-items: flex-start;
-        gap: 18px;
-        background: #ffffff;
-        border-radius: 10px;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-        padding: 15px 18px;
-        width: 420px; /* card nhỏ lại */
-        margin: 0 auto;
-        animation: fadeIn 0.3s ease-in-out;
-    }
-
-    .product_image img {
-        width: 130px;
-        height: auto;
-        border-radius: 6px;
-        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-        object-fit: contain;
-        transition: transform 0.25s ease;
-    }
-
-    .product_image img:hover {
-        transform: scale(1.05);
-    }
-
-    .product_info {
-        flex: 1;
-        font-size: 13.5px;
-        line-height: 1.5;
-        color: #444;
-    }
-
-    .product_info h3 {
-        font-size: 16px;
-        color: #e74c3c;
-        margin-bottom: 6px;
-        font-weight: 600;
-        text-transform: capitalize;
-    }
-
-    .price {
-        color: #e53935;
-        font-weight: bold;
-    }
-
-    /* Nút hành động */
-    .product_buttons {
-        margin-top: 12px;
-        display: flex;
-        gap: 8px;
-    }
-
-    .btn_back,
-    .btn_cart {
-        display: inline-block;
-        padding: 6px 12px;
-        border-radius: 6px;
-        text-decoration: none;
-        font-weight: 500;
-        font-size: 13px;
-        transition: all 0.3s ease;
-        color: white;
-    }
-
-    .btn_back {
-        background-color: #1a73e8;
-    }
-
-    .btn_back:hover {
-        background-color: #1557b0;
-        transform: translateY(-2px);
-    }
-
-    .btn_cart {
-        background-color: #28a745;
-    }
-
-    .btn_cart:hover {
-        background-color: #1e7e34;
-        transform: translateY(-2px);
-    }
-
-    @@keyframes fadeIn {
-        from {
-            opacity: 0;
-            transform: translateY(15px);
-        }
-
-        to {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    }
-
-    /* Responsive */
-    @@media (max-width: 768px) {
-        .center_content {
-            width: 90%;
-        }
-
-        .product_detail_box {
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            width: 90%;
-        }
-
-        .product_image img {
-            width: 120px;
-        }
-
-        .product_buttons {
-            justify-content: center;
-        }
-    }
-</style>
+ </div>

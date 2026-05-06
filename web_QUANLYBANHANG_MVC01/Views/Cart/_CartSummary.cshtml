@@ -1,0 +1,16 @@
+﻿@model web_QUANLYBANHANG_MVC01.Models.CartSummaryViewModel
+
+<div class="shopping_cart">
+    <div class="title_box">Shopping cart</div>
+    <div class="border_box">
+        <div class="cart_details">
+            @Model.TotalItems items<br />
+            Total: <span class="price">@string.Format("{0:N0} VND", Model.TotalAmount)</span>
+        </div>
+        <div class="cart_icon">
+            <a href="@Url.Action("Index", "Cart")" title="Xem giỏ hàng">
+                <img src="@Url.Content("~/HINH/shoppingcart.png")" alt="" width="48" height="48" />
+            </a>
+        </div>
+    </div>
+</div>
